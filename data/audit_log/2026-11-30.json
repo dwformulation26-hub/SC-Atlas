@@ -1,0 +1,478 @@
+{
+  "run_date": "2026-11-30",
+  "window": {
+    "from": "2026-11-27T09:08:00+09:00",
+    "to": "2026-11-30T09:13:59+09:00",
+    "tz": "Asia/Seoul",
+    "note": "Monday run after Sat/Sun gap with no run; previous run completed 2026-11-27T09:08 KST (Friday); extended to last actual completion per Step 1.1 (~72h, which also satisfies the floor)."
+  },
+  "queries_run": [
+    {
+      "tier": 1,
+      "lang": "en",
+      "query": "Halozyme ENHANZE Hypercon subcutaneous November 2026"
+    },
+    {
+      "tier": 1,
+      "lang": "en",
+      "query": "Alteogen ALT-B4 Hybrozyme license November 2026"
+    },
+    {
+      "tier": 1,
+      "lang": "en",
+      "query": "Xeris XeriJect OR Lindy Microglassification OR Nanoform OR InventageLab OR Prestige IDC224 subcutaneous November 2026"
+    },
+    {
+      "tier": 1,
+      "lang": "ko",
+      "query": "할로자임 인핸즈 하이퍼콘 고농도"
+    },
+    {
+      "tier": 1,
+      "lang": "ko",
+      "query": "알테오젠 ALT-B4 기술수출"
+    },
+    {
+      "tier": 1,
+      "lang": "ko",
+      "query": "삼성바이오에피스 셀트리온 SC 제형 고농도"
+    },
+    {
+      "tier": 2,
+      "lang": "en",
+      "query": "\"high concentration subcutaneous injection\" technology deal November 2026"
+    },
+    {
+      "tier": 2,
+      "lang": "en",
+      "query": "\"ultra-concentrated antibody formulation\" 2026"
+    },
+    {
+      "tier": 2,
+      "lang": "en",
+      "query": "\"high concentration injection\" biologics platform deal 2026"
+    },
+    {
+      "tier": 2,
+      "lang": "en",
+      "query": "\"high concentration suspension injection technology\" 2026"
+    },
+    {
+      "tier": 2,
+      "lang": "en",
+      "query": "subcutaneous biologics delivery platform deal November 2026"
+    },
+    {
+      "tier": 2,
+      "lang": "en",
+      "query": "hyaluronidase SC formulation deal 2026"
+    },
+    {
+      "tier": 2,
+      "lang": "ko",
+      "query": "고농도 주사 기술 2026"
+    },
+    {
+      "tier": 2,
+      "lang": "ko",
+      "query": "고농축 현탁 주사 기술"
+    },
+    {
+      "tier": 3,
+      "lang": "en",
+      "query": "Dupixent dupilumab subcutaneous high concentration November 2026"
+    },
+    {
+      "tier": 3,
+      "lang": "ko",
+      "query": "듀피젠트 피하주사 고농도"
+    },
+    {
+      "tier": 3,
+      "lang": "en",
+      "query": "ClinicalTrials.gov new trial registration high concentration subcutaneous antibody November 2026"
+    },
+    {
+      "tier": 3,
+      "lang": "en",
+      "query": "site:clinicaltrials.gov Hypercon OR ALT-B4 OR ENHANZE OR XeriJect 2026"
+    },
+    {
+      "tier": 4,
+      "lang": "ko",
+      "query": "알테오젠 셀트리온 삼성바이오에피스 삼성바이오로직스 기술이전 공시 11월"
+    },
+    {
+      "tier": 4,
+      "lang": "ko",
+      "query": "식약처 고농도 피하주사 허가 2026"
+    },
+    {
+      "tier": 4,
+      "lang": "ko",
+      "query": "특허청 히알루로니다제 고농도 제형 특허"
+    },
+    {
+      "tier": 4,
+      "lang": "ko",
+      "query": "국산 고농도 항체 제형 기술수출"
+    },
+    {
+      "tier": 5,
+      "lang": "en",
+      "query": "CHMP meeting highlights November 2026"
+    },
+    {
+      "tier": 5,
+      "lang": "ja",
+      "query": "MHLW PMDA 新薬 承認 2026年11月"
+    },
+    {
+      "tier": 5,
+      "lang": "en",
+      "query": "FDA novel drug approvals November 2026"
+    },
+    {
+      "tier": 5,
+      "lang": "ko",
+      "query": "식약처 의약품 허가 목록 2026년 11월"
+    },
+    {
+      "tier": 5,
+      "lang": "zh",
+      "query": "NMPA 药品批准 2026年11月 新药"
+    },
+    {
+      "tier": "added",
+      "lang": "en",
+      "query": "Sanofi Sarclisa Escena isatuximab subcutaneous on-body injector November 2026"
+    },
+    {
+      "tier": "added",
+      "lang": "en",
+      "query": "LEQEMBI IQLIK lecanemab subcutaneous November 2026"
+    },
+    {
+      "tier": "added",
+      "lang": "en",
+      "query": "Arecor Arestat high concentration formulation November 2026"
+    },
+    {
+      "tier": "added",
+      "lang": "en",
+      "query": "Samsung Biologics S-HiCon high concentration formulation 2026"
+    },
+    {
+      "tier": "added",
+      "lang": "en",
+      "query": "Prestige Biopharma IDC224 thermogel subcutaneous 2026"
+    },
+    {
+      "tier": "added",
+      "lang": "ko",
+      "query": "인벤티지랩 바이오플루이딕 고농도 2026"
+    },
+    {
+      "tier": "added",
+      "lang": "en",
+      "query": "Henlius HLX15 HLX02 HLX319 subcutaneous biosimilar November 2026"
+    },
+    {
+      "tier": "added",
+      "lang": "en",
+      "query": "BD Ypsomed Neopak XtraFlow YpsoMate 5.5 2026"
+    },
+    {
+      "tier": "added",
+      "lang": "en",
+      "query": "Nanoform pharma partnership biologics November 2026"
+    },
+    {
+      "tier": "added",
+      "lang": "en",
+      "query": "WuXi Biologics WuXiHigh 2026"
+    },
+    {
+      "tier": "added",
+      "lang": "ko",
+      "query": "종근당 PH20 고농도 피하주사 2026"
+    },
+    {
+      "tier": "added",
+      "lang": "ko",
+      "query": "아미코젠 히알루로니다제 2026"
+    },
+    {
+      "tier": "added",
+      "lang": "en",
+      "query": "Alphamab Oncology subcutaneous co-formulation high concentration 2026"
+    },
+    {
+      "tier": "added",
+      "lang": "en",
+      "query": "Bambusa Therapeutics BBT001 high concentration subcutaneous 2026"
+    },
+    {
+      "tier": "added",
+      "lang": "en",
+      "query": "Altruist Biologics Altru-CON Innovent subcutaneous 2026"
+    },
+    {
+      "tier": "added",
+      "lang": "en",
+      "query": "GC Biopharma Green Cross viscosity reducing excipient 2026"
+    },
+    {
+      "tier": "added",
+      "lang": "en",
+      "query": "Celltrion Herzuma SC subcutaneous 2026"
+    },
+    {
+      "tier": "added",
+      "lang": "en",
+      "query": "Chengdu Rongsheng Tiantan Weian subcutaneous immunoglobulin 2026"
+    },
+    {
+      "tier": "added",
+      "lang": "en",
+      "query": "Lonza aseptic spray drying microparticle biologics 2026"
+    },
+    {
+      "tier": "added",
+      "lang": "en",
+      "query": "Surf Bio Halozyme SnapShot Aerocon 2026"
+    },
+    {
+      "tier": "added",
+      "lang": "en",
+      "query": "Genentech Roche unbranded subcutaneous reformulation 2026"
+    },
+    {
+      "tier": "added",
+      "lang": "en",
+      "query": "BRL Ipca high concentration subcutaneous platform 2026"
+    }
+  ],
+  "candidates": [
+    {
+      "raw_title": "US FDA approves Rybrevant Faspro for head and neck cancer (ENHANZE)",
+      "published": "2026-11-06",
+      "lang": "en",
+      "gate_a": "pass",
+      "gate_b": "pass",
+      "gate_c": "primary",
+      "gate_d": "new",
+      "gate_e": "Installed-base label expansion for ENHANZE platform, directly on the HC/LV SC question.",
+      "date_source": "url",
+      "dedupe": "dup_event",
+      "verdict": "reject",
+      "reject_reason": "Same event already logged as deal_id halozyme_janssen_rybrevant-faspro_hnscc-approval_2026-11-05 (FDA decision 2026-11-05, JNJ press release 2026-11-06).",
+      "event_key": "enhanze_rybrevant-faspro_hnscc-approval_2026-11",
+      "canonical": false,
+      "corroborating_urls": [
+        "https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-u-s-fda-approval-of-rybrevant-faspro-amivantamab-and-hyaluronidase-lpuj-as-first-and-only-dual-targeted-therapy-for-advanced-head-and-neck-cancer"
+      ]
+    },
+    {
+      "raw_title": "Daewoong Pharmaceutical accelerates commercialization of Thermicra high-concentration injection and CLOPAM microneedle platforms",
+      "published": "2026-11-09",
+      "lang": "ko",
+      "gate_a": "reject",
+      "gate_b": "pass",
+      "gate_c": "primary",
+      "gate_d": "new",
+      "gate_e": "N/A -- fails Gate A.",
+      "date_source": "page",
+      "dedupe": "new",
+      "verdict": "reject",
+      "reject_reason": "Gate A: Thermicra is our own internal benchmark platform, never logged as an external Technology or Deal row. Already reflected in data/internal_targets.json (updated 2026-11-09, identical facts: 400+ mg/mL, no hyaluronidase).",
+      "event_key": null,
+      "canonical": true,
+      "corroborating_urls": [
+        "https://news.bizwatch.co.kr/article/healthcare/2026/11/09/0012"
+      ]
+    },
+    {
+      "raw_title": "G2G Bio presents InnoBioLAMP (750+ mg/mL) at PODD 2026",
+      "published": "2026-10-14",
+      "lang": "ko",
+      "gate_a": "pass",
+      "gate_b": "pass",
+      "gate_c": "primary",
+      "gate_d": "new",
+      "gate_e": "Installed/pipeline claim on a tracked HC-SC platform (InnoBioLAMP).",
+      "date_source": "url",
+      "dedupe": "dup_url",
+      "verdict": "reject",
+      "reject_reason": "Identical source_url (dailypharm.com/m.dailypharm.com idxno 343410) already logged as deal_id g2gbio_innobiolamp_podd2026-announcement_2026-10-14.",
+      "event_key": "g2gbio_innobiolamp_podd2026",
+      "canonical": false,
+      "corroborating_urls": []
+    },
+    {
+      "raw_title": "Henlius and Sandoz expand biosimilars collaboration to cover up to 10 mAb/ADC assets (incl. HLXTE-HAase1001 option)",
+      "published": "2026-08-17",
+      "lang": "en",
+      "gate_a": "pass",
+      "gate_b": "pass",
+      "gate_c": "primary",
+      "gate_d": "new",
+      "gate_e": "Hyaluronidase platform option relevant to future SC conversions.",
+      "date_source": "page",
+      "dedupe": "dup_event",
+      "verdict": "reject",
+      "reject_reason": "Same Aug-17-2026 deal already logged as henlius_sandoz_hlxte-haase1001-option_2026-08-17 (same prnasia press release).",
+      "event_key": "henlius_sandoz_10-asset-collab_2026-08-17",
+      "canonical": false,
+      "corroborating_urls": [
+        "https://www.biopharminternational.com/view/henlius-and-sandoz-expand-biosimilars-collaboration-to-cover-up-to-10-mab-and-adc-assets"
+      ]
+    },
+    {
+      "raw_title": "InventageLab IVL-BioFluidic reaches ~500 mg/mL concentration (up from 400 mg/mL), PODD 2026 presentation",
+      "published": "2026-10-29",
+      "lang": "ko",
+      "gate_a": "pass",
+      "gate_b": "pass",
+      "gate_c": "primary",
+      "gate_d": "new",
+      "gate_e": "Direct concentration-performance update on a tracked HC-SC platform.",
+      "date_source": "url",
+      "dedupe": "dup_url",
+      "verdict": "reject",
+      "reject_reason": "Same source_url (metroseoul.co.kr/article/20261101500041) already logged as inventagelab_podd2026-presentation_2026-10-29.",
+      "event_key": "inventagelab_podd2026",
+      "canonical": false,
+      "corroborating_urls": []
+    },
+    {
+      "raw_title": "Nanoform selects global CDMO partner for GMP manufacturing of ultra-high-concentration biologics",
+      "published": "2026-11-17",
+      "lang": "en",
+      "gate_a": "pass",
+      "gate_b": "pass",
+      "gate_c": "primary",
+      "gate_d": "new",
+      "gate_e": "Manufacturing scale-up milestone for a tracked HC-SC platform.",
+      "date_source": "url",
+      "dedupe": "dup_event",
+      "verdict": "reject",
+      "reject_reason": "Same event already logged as nanoform_cdmo-ultra-high-concentration-biologics_2026-11-17 (mfn.se primary release; mirror outlets BioProcess/PharmaceuticalOnline carry the same release).",
+      "event_key": "nanoform_cdmo-partner_2026-11-17",
+      "canonical": false,
+      "corroborating_urls": [
+        "https://www.bioprocessonline.com/doc/inside-information-nanoform-selects-global-cdmo-partner-for-gmp-manufacturing-of-ultra-high-concentration-biologics-0001",
+        "https://www.pharmaceuticalonline.com/doc/inside-information-nanoform-selects-global-cdmo-partner-for-gmp-manufacturing-of-ultra-high-concentration-biologics-0001"
+      ]
+    },
+    {
+      "raw_title": "Celltrion Yuflyma 20mg/0.2mL citrate-free low-dose adalimumab formulation approved (KR)",
+      "published": "2026-03",
+      "lang": "ko",
+      "gate_a": "reject",
+      "gate_b": "pass",
+      "gate_c": "secondary",
+      "gate_d": "new",
+      "gate_e": "N/A -- fails Gate A.",
+      "date_source": "unconfirmed",
+      "dedupe": "new",
+      "verdict": "reject",
+      "reject_reason": "Gate A: a dose-strength SKU of an existing marketed biosimilar (adalimumab, not a tracked molecule/platform), no novel concentration-enabling delivery technology -- standard high-concentration biosimilar line extension, not a platform event.",
+      "event_key": null,
+      "canonical": true,
+      "corroborating_urls": []
+    },
+    {
+      "raw_title": "Ipca Labs / BRL global licensing collaboration for HC-SC biologics",
+      "published": "2026-06-12",
+      "lang": "en",
+      "gate_a": "pass",
+      "gate_b": "pass",
+      "gate_c": "primary",
+      "gate_d": "new",
+      "gate_e": "Licensing event on a tracked HC-SC platform (BRL).",
+      "date_source": "url",
+      "dedupe": "dup_event",
+      "verdict": "reject",
+      "reject_reason": "Already logged as ipca_brl_license_2026-06 (biospectrumindia.com, same date/parties).",
+      "event_key": "ipca_brl_license_2026-06",
+      "canonical": false,
+      "corroborating_urls": []
+    },
+    {
+      "raw_title": "Lonza expands aseptic spray drying platform for high-dose biologics",
+      "published": "2026-10-01/08",
+      "lang": "en",
+      "gate_a": "pass",
+      "gate_b": "pass",
+      "gate_c": "primary",
+      "gate_d": "new",
+      "gate_e": "Platform-maturity update on a tracked HC-SC technology.",
+      "date_source": "url",
+      "dedupe": "dup_event",
+      "verdict": "reject",
+      "reject_reason": "Already logged as lonza_aseptic-spray-drying_platform-announcement_2026-10-01 (contractpharma.com, same announcement); CPHI Milan Oct-8 coverage recirculates the same story.",
+      "event_key": "lonza_aseptic-spray-drying_2026-10",
+      "canonical": false,
+      "corroborating_urls": []
+    },
+    {
+      "raw_title": "CHMP Nov 9-12 2026 highlights: aumolertinib, baxdrostat, insulin aspart biosimilars, Gazyvaro (obinutuzumab) SLE extension",
+      "published": "2026-11-12",
+      "lang": "en",
+      "gate_a": "reject",
+      "gate_b": "pass",
+      "gate_c": "primary",
+      "gate_d": "new",
+      "gate_e": "N/A -- no tracked molecule/brand named on the Tier 5 list appears in this meeting's outcomes.",
+      "date_source": "page",
+      "dedupe": "new",
+      "verdict": "reject",
+      "reject_reason": "Gate A: none of the molecules in this CHMP cycle (aumolertinib, baxdrostat, insulin aspart biosimilars, obinutuzumab/Gazyvaro, osilodrostat/Isturisa) are on the Tier 5 molecule list or otherwise HC/LV-SC-relevant.",
+      "event_key": null,
+      "canonical": true,
+      "corroborating_urls": [
+        "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026"
+      ]
+    },
+    {
+      "raw_title": "FDA Nov 2026 approvals roundup (RAPS, Nov 19): Regeneron gMG drug, Sanofi rare-neuro pill, GSK lung cancer drug, Beren pediatric drug",
+      "published": "2026-11-19",
+      "lang": "en",
+      "gate_a": "reject",
+      "gate_b": "pass",
+      "gate_c": "primary",
+      "gate_d": "new",
+      "gate_e": "N/A -- none of these approvals touch a tracked molecule/platform.",
+      "date_source": "page",
+      "dedupe": "new",
+      "verdict": "reject",
+      "reject_reason": "Gate A: none of the named approvals are on the Tier 5 molecule list or involve HC/LV SC delivery technology.",
+      "event_key": null,
+      "canonical": true,
+      "corroborating_urls": [
+        "https://www.raps.org/resource/recon-fda-approves-drugs-for-four-rare-diseases-pfizer-signs-2-6b-licensing-deal-in-china-for-in-vivo-car-t.html"
+      ]
+    },
+    {
+      "raw_title": "NMPA Nov 12 2026 batch: 信诺维 (anti-resistant antibiotic), Lilly oral GLP-1 orforglipron, Hengrui ANGPTL3 mAb (HoFH)",
+      "published": "2026-11-12",
+      "lang": "zh",
+      "gate_a": "reject",
+      "gate_b": "pass",
+      "gate_c": "primary",
+      "gate_d": "new",
+      "gate_e": "N/A -- omnibus batch checked per Gate B rule; none of the line items are tracked molecules.",
+      "date_source": "page",
+      "dedupe": "new",
+      "verdict": "reject",
+      "reject_reason": "Gate A: none of the Nov 12 batch (antibiotic, oral GLP-1, ANGPTL3 mAb) or the Nov 2-8 batch (CAR-T, TCM cold remedy) are on the Tier 5 molecule list.",
+      "event_key": null,
+      "canonical": true,
+      "corroborating_urls": [
+        "https://finance.eastmoney.com/a/202611133930281275.html"
+      ]
+    }
+  ],
+  "findings": []
+}
