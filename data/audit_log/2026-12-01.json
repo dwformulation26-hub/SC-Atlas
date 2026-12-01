@@ -1,0 +1,439 @@
+{
+  "run_date": "2026-12-01",
+  "window": {
+    "from": "2026-11-30T09:13:59+09:00",
+    "to": "2026-12-01T09:13:47+09:00",
+    "tz": "Asia/Seoul",
+    "note": "Normal weekday run (~24h). Previous run completed 2026-11-30T09:13:59+09:00 (Monday); today is Tuesday with no missed day since, so no extension beyond the ordinary window."
+  },
+  "queries_run": [
+    {
+      "tier": 1,
+      "lang": "en",
+      "query": "Halozyme ENHANZE Hypercon subcutaneous December 2026"
+    },
+    {
+      "tier": 1,
+      "lang": "en",
+      "query": "Alteogen ALT-B4 Hybrozyme license November December 2026"
+    },
+    {
+      "tier": 1,
+      "lang": "en",
+      "query": "(Xeris XeriJect | Lindy Microglassification | Nanoform | Crystalomics | InventageLab | Prestige Biopharma IDC224) subcutaneous 2026"
+    },
+    {
+      "tier": 1,
+      "lang": "ko",
+      "query": "할로자임 인핸즈 하이퍼콘 고농도"
+    },
+    {
+      "tier": 1,
+      "lang": "ko",
+      "query": "알테오젠 ALT-B4 기술수출"
+    },
+    {
+      "tier": 1,
+      "lang": "ko",
+      "query": "삼성바이오에피스 셀트리온 SC 제형 고농도"
+    },
+    {
+      "tier": 2,
+      "lang": "en",
+      "query": "\"high concentration subcutaneous injection\" 2026"
+    },
+    {
+      "tier": 2,
+      "lang": "en",
+      "query": "\"ultra-concentrated antibody formulation\" 2026"
+    },
+    {
+      "tier": 2,
+      "lang": "en",
+      "query": "\"high concentration injection\" biologics platform deal 2026"
+    },
+    {
+      "tier": 2,
+      "lang": "en",
+      "query": "\"high concentration suspension injection technology\""
+    },
+    {
+      "tier": 2,
+      "lang": "en",
+      "query": "subcutaneous biologics delivery platform deal December 2026 / hyaluronidase SC formulation deal 2026"
+    },
+    {
+      "tier": 2,
+      "lang": "ko",
+      "query": "고농도 주사 기술 / 고농축 현탁 주사 기술 동향"
+    },
+    {
+      "tier": 3,
+      "lang": "en",
+      "query": "Dupixent dupilumab subcutaneous high concentration December 2026"
+    },
+    {
+      "tier": 3,
+      "lang": "ko",
+      "query": "듀피젠트 피하주사 고농도"
+    },
+    {
+      "tier": 4,
+      "lang": "ko",
+      "query": "알테오젠 셀트리온 삼성바이오에피스 삼성바이오로직스 기술이전 공시 (DART; fallback rung 5, search-engine indirection -- dart.fss.or.kr EGRESS_BLOCKED)"
+    },
+    {
+      "tier": 4,
+      "lang": "ko",
+      "query": "식약처 고농도 피하주사 허가 / 특허청 히알루로니다제 고농도 제형"
+    },
+    {
+      "tier": 4,
+      "lang": "ko",
+      "query": "국산 고농도 항체 제형 기술수출"
+    },
+    {
+      "tier": 5,
+      "lang": "en",
+      "query": "CHMP meeting highlights November December 2026 (EMA)"
+    },
+    {
+      "tier": 5,
+      "lang": "ja",
+      "query": "MHLW PMDA 新薬 一斉承認 2026年12月"
+    },
+    {
+      "tier": 5,
+      "lang": "en",
+      "query": "FDA.gov Novel Drug Approvals 2026 list"
+    },
+    {
+      "tier": 5,
+      "lang": "ko",
+      "query": "식약처 의약품 허가 목록 2026년 11월/12월"
+    },
+    {
+      "tier": 5,
+      "lang": "zh",
+      "query": "NMPA 药品批准 2026年12月 approval list"
+    },
+    {
+      "tier": 4,
+      "lang": "ko",
+      "query": "[retry after tool error on first attempt] 고농도 주사 기술 동향"
+    }
+  ],
+  "candidates": [
+    {
+      "raw_title": "Halozyme/Oruka Hypercon license for ORKA-001 (psoriasis)",
+      "published": "2026-05-06",
+      "lang": "en",
+      "gate_a": "pass",
+      "gate_b": "pass",
+      "gate_c": "primary",
+      "gate_d": "new",
+      "gate_e": "Hypercon license for a new molecule target -- installed-pipeline fact for the Hypercon platform.",
+      "date_source": "url",
+      "dedupe": "dup_event",
+      "verdict": "reject",
+      "reject_reason": "Already logged as deal_id halozyme_oruka_2026-05-06 (confirmed by grep against data/deals_db.py).",
+      "event_key": "halozyme_oruka_orka-001_2026-05",
+      "canonical": false,
+      "corroborating_urls": []
+    },
+    {
+      "raw_title": "Alteogen-Biogen ALT-B4 exclusive license, up to $549M",
+      "published": "2026-03-25",
+      "lang": "ko",
+      "gate_a": "pass",
+      "gate_b": "pass",
+      "gate_c": "primary",
+      "gate_d": "new",
+      "gate_e": "New ALT-B4 licensing deal, directly on the tracker's platform-licensing ledger.",
+      "date_source": "url",
+      "dedupe": "dup_event",
+      "verdict": "reject",
+      "reject_reason": "Already logged as deal_id alteogen_biogen_2026-03.",
+      "event_key": "alteogen_biogen_alt-b4_2026-03",
+      "canonical": false,
+      "corroborating_urls": []
+    },
+    {
+      "raw_title": "Alteogen ALT-B4 license to undisclosed top-10 global pharma, up to KRW521.9B/$365M",
+      "published": "2026-08-05",
+      "lang": "ko",
+      "gate_a": "pass",
+      "gate_b": "pass",
+      "gate_c": "primary",
+      "gate_d": "new",
+      "gate_e": "New ALT-B4 licensing deal.",
+      "date_source": "url",
+      "dedupe": "dup_event",
+      "verdict": "reject",
+      "reject_reason": "Already logged (deal referencing 'alteogen-alt-b4-hybrozyme-subcutaneous-license-deal-365-million').",
+      "event_key": "alteogen_undisclosed-pharma_365m_2026-08",
+      "canonical": false,
+      "corroborating_urls": []
+    },
+    {
+      "raw_title": "Alteogen-Novartis ALT-B4 option/license, up to KRW4.4165T (~$3.2B)",
+      "published": "2026-09-02",
+      "lang": "ko",
+      "gate_a": "pass",
+      "gate_b": "pass",
+      "gate_c": "primary",
+      "gate_d": "new",
+      "gate_e": "Largest ALT-B4 licensing deal to date; directly on the tracker's platform-licensing ledger.",
+      "date_source": "url",
+      "dedupe": "dup_event",
+      "verdict": "reject",
+      "reject_reason": "Already logged (Novartis $3.2bn ALT-B4 deal, Sept 2026 -- same event as koreatimes.co.kr/manufacturingchemist coverage already in the tracker).",
+      "event_key": "alteogen_novartis_alt-b4_2026-09",
+      "canonical": false,
+      "corroborating_urls": []
+    },
+    {
+      "raw_title": "Xeris Notice of Allowance from USPTO for XP-8121 (once-weekly SC levothyroxine, XeriSol)",
+      "published": "2025-12-01",
+      "lang": "en",
+      "gate_a": "reject",
+      "gate_b": "pass",
+      "gate_c": "primary",
+      "gate_d": "new",
+      "gate_e": "N/A -- fails Gate A.",
+      "date_source": "url",
+      "dedupe": "new",
+      "verdict": "reject",
+      "reject_reason": "Gate A: XP-8121 is a once-weekly SC small-molecule (levothyroxine) formulation on Xeris's XeriSol line, not an antibody/biologic concentration play; no concentration or volume claim is the subject (the claim is dosing-frequency reduction). Distinct from the tracked XeriJect biologics-suspension platform. Also 2025-12-01, well outside any plausible window and pre-dates most of the tracker's coverage.",
+      "event_key": null,
+      "canonical": true,
+      "corroborating_urls": []
+    },
+    {
+      "raw_title": "Halozyme acquires Surf Bio (SnapShot/MoNi), up to ~$400M",
+      "published": "2026-01-01",
+      "lang": "en",
+      "gate_a": "pass",
+      "gate_b": "pass",
+      "gate_c": "primary",
+      "gate_d": "new",
+      "gate_e": "Installed-base/acquisition fact for a tracked platform (snapshot_surfbio).",
+      "date_source": "url",
+      "dedupe": "dup_event",
+      "verdict": "reject",
+      "reject_reason": "Already logged as deal_id surfbio_halozyme_2025-12.",
+      "event_key": "surfbio_halozyme_acquisition",
+      "canonical": false,
+      "corroborating_urls": []
+    },
+    {
+      "raw_title": "Halozyme/Vertex Hypercon license, $15M upfront",
+      "published": "2026-04",
+      "lang": "en",
+      "gate_a": "pass",
+      "gate_b": "pass",
+      "gate_c": "primary",
+      "gate_d": "new",
+      "gate_e": "Hypercon pipeline fact.",
+      "date_source": "url",
+      "dedupe": "dup_event",
+      "verdict": "reject",
+      "reject_reason": "Already logged as deal_id halozyme_vertex_2026-04.",
+      "event_key": "halozyme_vertex_hypercon_2026-04",
+      "canonical": false,
+      "corroborating_urls": []
+    },
+    {
+      "raw_title": "Halozyme/GSK ENHANZE deal for an ADC",
+      "published": "2026-05",
+      "lang": "en",
+      "gate_a": "pass",
+      "gate_b": "pass",
+      "gate_c": "primary",
+      "gate_d": "new",
+      "gate_e": "ENHANZE pipeline fact.",
+      "date_source": "url",
+      "dedupe": "dup_event",
+      "verdict": "reject",
+      "reject_reason": "Already logged as deal_id halozyme_gsk_2026-05 (and a separate older alteogen_gsk-tesaro_2026-01 on the ALT-B4 side).",
+      "event_key": "halozyme_gsk_enhanze_2026-05",
+      "canonical": false,
+      "corroborating_urls": []
+    },
+    {
+      "raw_title": "Halozyme/Takeda ENHANZE license for vedolizumab (Entyvio)",
+      "published": "2026-01-08",
+      "lang": "en",
+      "gate_a": "pass",
+      "gate_b": "pass",
+      "gate_c": "primary",
+      "gate_d": "new",
+      "gate_e": "ENHANZE pipeline fact.",
+      "date_source": "url",
+      "dedupe": "dup_event",
+      "verdict": "reject",
+      "reject_reason": "Already logged as deal_id halozyme_takeda_vedolizumab_2026-01-08.",
+      "event_key": "halozyme_takeda_vedolizumab_2026-01",
+      "canonical": false,
+      "corroborating_urls": []
+    },
+    {
+      "raw_title": "Henlius/Sandoz 10-asset biosimilar collaboration + HLXTE-HAase1001 hyaluronidase option",
+      "published": "2026-08-17",
+      "lang": "en",
+      "gate_a": "pass",
+      "gate_b": "pass",
+      "gate_c": "primary",
+      "gate_d": "new",
+      "gate_e": "New hyaluronidase platform licensing option -- sixth independent HC-SC enzyme platform.",
+      "date_source": "url",
+      "dedupe": "dup_event",
+      "verdict": "reject",
+      "reject_reason": "Already logged as deal_id henlius_sandoz_hlxte-haase1001-option_2026-08-17 (added in the 2026-11-26 run).",
+      "event_key": "henlius_sandoz_hlxte-haase1001_2026-08",
+      "canonical": false,
+      "corroborating_urls": []
+    },
+    {
+      "raw_title": "Samsung Bioepis hyaluronidase purification PCT applications (WO2026/142299, WO2026/142300) and ISR/ISA novelty rejection",
+      "published": "2026-07-02 (publication); 2026-07-28 (ISR coverage)",
+      "lang": "ko",
+      "gate_a": "pass",
+      "gate_b": "pass",
+      "gate_c": "primary",
+      "gate_d": "new",
+      "gate_e": "New hyaluronidase-platform IP fact on a tracked technology row.",
+      "date_source": "url",
+      "dedupe": "dup_event",
+      "verdict": "reject",
+      "reject_reason": "Already logged as deal_ids samsungbioepis_ph20_disclosure_2026-07-13, samsungbioepis_celltrion_keytruda-market_2026-07-14, and samsungbioepis_isr-novelty-rejection_2026-07-14.",
+      "event_key": "samsungbioepis_ph20_patents_2026-07",
+      "canonical": false,
+      "corroborating_urls": []
+    },
+    {
+      "raw_title": "InventageLab IVL-BioFluidic -- BIO USA 2026 disclosure, KRW98.5B funding round, domestic MTAs, PCT filing",
+      "published": "2026-03 / 2026-06 / 2026-09-02",
+      "lang": "ko",
+      "gate_a": "pass",
+      "gate_b": "pass",
+      "gate_c": "primary",
+      "gate_d": "new",
+      "gate_e": "IVL-BioFluidic platform milestones on a tracked technology row.",
+      "date_source": "url",
+      "dedupe": "dup_event",
+      "verdict": "reject",
+      "reject_reason": "Already logged as deal_ids inventagelab_bio-usa_2026-06, inventagelab_funding_2026-03, inventagelab_domestic-mta_2026-09-02.",
+      "event_key": "inventagelab_ivl-biofluidic_milestones_2026",
+      "canonical": false,
+      "corroborating_urls": []
+    },
+    {
+      "raw_title": "G2G Bio InnoBioLAMP -- Celltrion MOU/MTA, 750 mg/mL IgG disclosure, PODD 2026 presentation",
+      "published": "2026-07-30 / 2026-08-05 / 2026-10-14",
+      "lang": "ko",
+      "gate_a": "pass",
+      "gate_b": "pass",
+      "gate_c": "primary",
+      "gate_d": "new",
+      "gate_e": "InnoBioLAMP platform milestones on a tracked technology row.",
+      "date_source": "url",
+      "dedupe": "dup_event",
+      "verdict": "reject",
+      "reject_reason": "Already logged as deal_ids g2gbio_celltrion_mou_2026-07-30, the 750 mg/mL correction deal, and g2gbio_innobiolamp_podd2026-announcement_2026-10-14.",
+      "event_key": "g2gbio_innobiolamp_milestones_2026",
+      "canonical": false,
+      "corroborating_urls": []
+    },
+    {
+      "raw_title": "CHMP meeting highlights, 9-12 November 2026 (EMA)",
+      "published": "2026-11-12",
+      "lang": "en",
+      "gate_a": "reject",
+      "gate_b": "pass",
+      "gate_c": "primary",
+      "gate_d": "new",
+      "gate_e": "N/A -- fails Gate A.",
+      "date_source": "page",
+      "dedupe": "new",
+      "verdict": "reject",
+      "reject_reason": "Gate A: Tier 5 molecule-name scan against the November 2026 CHMP highlights (new approvals: Aumseqa/aumolertinib, Baxfendy/baxdrostat, Zybrivo/sintilimab, Garzulys and Donrafylix insulin aspart biosimilars; extensions: Gazyvaro/obinutuzumab to SLE, Isturisa/osilodrostat pediatric) found none of the Tier 5 molecule-list brand/generic names (pembrolizumab, nivolumab, atezolizumab, ocrelizumab, daratumumab, amivantamab, efgartigimod, pertuzumab+trastuzumab, trastuzumab, rituximab, immune globulin 10%, dupilumab, lecanemab, isatuximab) or any tracked platform/company name. No December 2026 CHMP meeting has occurred yet as of this run.",
+      "event_key": null,
+      "canonical": true,
+      "corroborating_urls": [
+        "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026"
+      ]
+    },
+    {
+      "raw_title": "FDA.gov Novel Drug Approvals 2026 list / MHLW-PMDA batch approvals / NMPA December 2026 approvals / MFDS Nov-Dec 2026 approvals list",
+      "published": null,
+      "lang": "en",
+      "gate_a": "reject",
+      "gate_b": "reject",
+      "gate_c": "unverified",
+      "gate_d": "new",
+      "gate_e": "N/A -- no candidate event; regulator list pages checked directly per Tier 5 but yielded no Tier-5-molecule or tracked-platform hit for the current window.",
+      "date_source": "unconfirmed",
+      "dedupe": "new",
+      "verdict": "reject",
+      "reject_reason": "Tier 5 regulatory-calendar sweep (queries 19-22): FDA's 2026 novel-drug list page did not render a parseable table and secondary trade summaries cover H1 2026 only; no December 2026 MHLW/PMDA batch-approval release found (latest located batch was MHLW's 2025-12-22 notice); no NMPA December 2026 approval list found (official site access-limited; only background/2025 summaries found); no MFDS (식약처) November/December 2026 approvals list found via search (recommend nedrug.mfds.go.kr direct lookup in a future run if egress allows). None of these yielded a discrete named-molecule candidate to run through Gate A/B, so this is logged as a sweep-coverage note rather than a per-item reject.",
+      "event_key": null,
+      "canonical": true,
+      "corroborating_urls": []
+    },
+    {
+      "raw_title": "Dupixent (dupilumab) FDA label supplement 761055s075 -- 200 mg/1.14 mL (175 mg/mL) presentation alongside 300 mg/2 mL (150 mg/mL)",
+      "published": null,
+      "lang": "en",
+      "gate_a": "pass",
+      "gate_b": "reject",
+      "gate_c": "primary",
+      "gate_d": "new",
+      "gate_e": "N/A -- fails Gate B.",
+      "date_source": "unconfirmed",
+      "dedupe": "new",
+      "verdict": "reject",
+      "reject_reason": "Gate B: the 200 mg/1.14 mL (~175 mg/mL) Dupixent presentation is a long-standing, previously-approved pediatric/lower-weight-dosing presentation, not a new discrete dated event -- the label supplement itself could not be parsed (binary PDF, no extractable revision-history text) and no 'newly added strength' claim could be confirmed. Our internal_targets.json dupixent entry's 150 mg/mL figure describes the standard adult commercial presentation, consistent with public Sanofi/EMA/FDA labeling; not treated as a correction absent a dated change.",
+      "event_key": null,
+      "canonical": true,
+      "corroborating_urls": [
+        "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761055s075lbl.pdf"
+      ]
+    },
+    {
+      "raw_title": "Celltrion Herzuma SC (CT-P6 SC) Korean patent-invalidation trial filed one day ahead of its MFDS approval application",
+      "published": "~2026-05-27",
+      "lang": "ko",
+      "gate_a": "pass",
+      "gate_b": "pass",
+      "gate_c": "secondary",
+      "gate_d": "new",
+      "gate_e": "Additional IP-strategy detail on an already-tracked Herzuma SC Korean regulatory campaign.",
+      "date_source": "unconfirmed",
+      "dedupe": "dup_event",
+      "verdict": "reject",
+      "reject_reason": "Same underlying Celltrion Herzuma SC Korean regulatory campaign already logged as deal_id celltrion_mfds-filing_2026-05 (MFDS filing, 2026-05-28); the patent-trial filing is additional procedural detail on the same campaign rather than an independent event, and the source article's exact date could not be confirmed (dailypharm idxno=339519 brackets to roughly May-June 2026 against this run's informal anchor check, well outside the window).",
+      "event_key": "celltrion_herzuma-sc_kr-regulatory_2026-05",
+      "canonical": false,
+      "corroborating_urls": []
+    },
+    {
+      "raw_title": "G2G Bio InnoBioLAMP ultra-high-concentration antibody SC platform, PODD 2026 (750+ mg/mL)",
+      "published": "2026-10-14",
+      "lang": "ko",
+      "gate_a": "pass",
+      "gate_b": "pass",
+      "gate_c": "primary",
+      "gate_d": "new",
+      "gate_e": "Installed/pipeline claim on a tracked HC-SC platform.",
+      "date_source": "url",
+      "dedupe": "dup_url",
+      "verdict": "reject",
+      "reject_reason": "Identical source_url (dailypharm.com idxno 343410) already logged as deal_id g2gbio_innobiolamp_podd2026-announcement_2026-10-14 (confirmed again this run via Tier 4 KO query).",
+      "event_key": "g2gbio_innobiolamp_podd2026",
+      "canonical": false,
+      "corroborating_urls": []
+    }
+  ],
+  "findings": []
+}
