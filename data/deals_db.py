@@ -2473,6 +2473,6 @@ DEALS = [
         'relevance': 'High',
         'confidence': 'Primary',
         'flagged': False,
-        'new_in_digest': True,
+        'new_in_digest': False,
     },
 ]
