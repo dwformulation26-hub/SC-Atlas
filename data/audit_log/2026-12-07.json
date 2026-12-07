@@ -1,0 +1,211 @@
+{
+  "run_date": "2026-12-07",
+  "window": {
+    "from": "2026-12-04T09:08:00+09:00",
+    "to": "2026-12-07T09:08:32+09:00",
+    "tz": "Asia/Seoul",
+    "extended": true,
+    "note": "Monday run after a weekend gap (Sat 12-05, Sun 12-06 not run). Extended back to the previous run's actual completion (2026-12-04 09:08 KST, 'No new findings' run) rather than the normal ~24h window, per the Monday/post-gap rule. ~72 hours total."
+  },
+  "queries_run": [
+    {"tier": 1, "lang": "en", "query": "Halozyme ENHANZE Hypercon subcutaneous December 2026"},
+    {"tier": 1, "lang": "en", "query": "Alteogen ALT-B4 Hybrozyme license agreement December 2026"},
+    {"tier": 1, "lang": "en", "query": "Xeris XeriJect OR Lindy Microglassification OR Nanoform OR Crystalomics OR InventageLab OR Prestige IDC224 subcutaneous December 2026"},
+    {"tier": 1, "lang": "ko", "query": "할로자임 인핸즈 하이퍼콘 고농도"},
+    {"tier": 1, "lang": "ko", "query": "알테오젠 ALT-B4 기술수출"},
+    {"tier": 1, "lang": "ko", "query": "삼성바이오에피스 셀트리온 SC 제형 고농도"},
+    {"tier": 2, "lang": "en", "query": "\"high concentration subcutaneous injection\" December 2026"},
+    {"tier": 2, "lang": "en", "query": "\"ultra-concentrated antibody formulation\" 2026"},
+    {"tier": 2, "lang": "en", "query": "\"high concentration injection\" biologics deal December 2026"},
+    {"tier": 2, "lang": "en", "query": "\"high concentration suspension injection technology\""},
+    {"tier": 2, "lang": "en", "query": "subcutaneous biologics delivery platform deal December 2026"},
+    {"tier": 2, "lang": "ko", "query": "고농도 주사 기술 고농축 현탁 주사 기술 2026"},
+    {"tier": 3, "lang": "en", "query": "Dupixent dupilumab subcutaneous high concentration formulation December 2026"},
+    {"tier": 3, "lang": "ko", "query": "듀피젠트 피하주사 고농도"},
+    {"tier": 4, "lang": "ko", "query": "알테오젠 셀트리온 삼성바이오에피스 삼성바이오로직스 기술이전 공시 12월"},
+    {"tier": 4, "lang": "ko", "query": "식약처 고농도 피하주사 허가 2026년 12월 / 특허청 히알루로니다제 고농도 제형 특허"},
+    {"tier": 4, "lang": "ko", "query": "국산 고농도 항체 제형 기술수출 2026 (native-phrasing sweep)"},
+    {"tier": 5, "lang": "en", "query": "CHMP meeting highlights December 2026"},
+    {"tier": 5, "lang": "ja", "query": "MHLW PMDA 新薬 一斉承認 2026年12月"},
+    {"tier": 5, "lang": "en", "query": "FDA.gov 2026 Biological Approvals / Novel Drug Approvals December"},
+    {"tier": 5, "lang": "ko", "query": "식약처 의약품 허가 목록 2026년 12월"},
+    {"tier": 5, "lang": "zh", "query": "NMPA 药品批准 2026年12月 批件"},
+    {"tier": 1, "lang": "en", "query": "Halozyme news December 5 6 2026 (targeted freshness check)"},
+    {"tier": 1, "lang": "ko", "query": "알테오젠 12월 공시 뉴스 (targeted freshness check)"},
+    {"tier": 5, "lang": "en", "query": "Rybrevant Faspro OR Vyvgart Hytrulo OR Darzalex Faspro OR Ocrevus Zunovo approval label December 2026 (Tier 5 molecule list check)"},
+    {"tier": 5, "lang": "en", "query": "Opdivo Qvantig Keytruda SC news this week (Tier 5 molecule list check)"}
+  ],
+  "candidates": [
+    {
+      "raw_title": "ViiV Healthcare and Halozyme Enter Global Collaboration and License Agreement for ENHANZE Drug Delivery Technology to Enable Development of Ultra Long-Acting Medicines for HIV",
+      "published": "2021-06-22", "lang": "en",
+      "gate_a": "pass", "gate_b": "pass", "gate_c": "primary", "gate_d": "new",
+      "gate_e": "Adds a licensing deal for Halozyme's ENHANZE platform (a tracked SC delivery technology) licensing large-volume SC dispersal to a new target class, broadening the tracker's picture of Halozyme's partnered pipeline breadth versus Alteogen's ALT-B4.",
+      "date_source": "page", "dedupe": "new",
+      "verdict": "log", "reject_reason": null,
+      "event_key": "halozyme_viiv_hiv-enhanze_2021-06-22", "canonical": true,
+      "corroborating_urls": []
+    },
+    {
+      "raw_title": "Alteogen-Biogen exclusive SC license (two ALT-B4-enabled products)",
+      "published": "2026-03-01", "lang": "ko/en", "gate_a": "pass", "gate_b": "pass", "gate_c": "primary",
+      "gate_d": "new", "gate_e": "n/a (dup)", "date_source": "url", "dedupe": "dup_deal_id",
+      "verdict": "reject", "reject_reason": "Already tracked as alteogen_biogen_2026-03; out of window anyway.",
+      "event_key": "alteogen_biogen_2026-03", "canonical": false, "corroborating_urls": []
+    },
+    {
+      "raw_title": "Alteogen undisclosed global pharma ALT-B4 license, up to $365M",
+      "published": "2026-08-05", "lang": "ko", "gate_a": "pass", "gate_b": "pass", "gate_c": "primary",
+      "gate_d": "new", "gate_e": "n/a (dup)", "date_source": "url", "dedupe": "dup_deal_id",
+      "verdict": "reject", "reject_reason": "Already tracked as alteogen_undisclosed-pharma_2026-08; out of window.",
+      "event_key": "alteogen_undisclosed-pharma_2026-08", "canonical": false, "corroborating_urls": []
+    },
+    {
+      "raw_title": "Alteogen-Novartis ALT-B4 option & license, up to KRW 4.4165T",
+      "published": "2026-09-02", "lang": "ko/en", "gate_a": "pass", "gate_b": "pass", "gate_c": "primary",
+      "gate_d": "new", "gate_e": "n/a (dup)", "date_source": "url", "dedupe": "dup_deal_id",
+      "verdict": "reject", "reject_reason": "Already tracked as alteogen_novartis_2026-09; out of window.",
+      "event_key": "alteogen_novartis_2026-09", "canonical": false, "corroborating_urls": []
+    },
+    {
+      "raw_title": "Huons Lab HyDiffuse ADC SC composition patent",
+      "published": "2026-07-27", "lang": "ko", "gate_a": "pass", "gate_b": "pass", "gate_c": "primary",
+      "gate_d": "new", "gate_e": "n/a (dup)", "date_source": "url", "dedupe": "dup_deal_id",
+      "verdict": "reject", "reject_reason": "Already tracked as huonslab_hydiffuze_adc-patent_2026-07-27; out of window.",
+      "event_key": "huonslab_hydiffuze_adc-patent_2026-07-27", "canonical": false, "corroborating_urls": []
+    },
+    {
+      "raw_title": "Samsung Bioepis PH20 patent disclosure (WO2026142299 / WO2026142300)",
+      "published": "2026-07-13", "lang": "ko", "gate_a": "pass", "gate_b": "pass", "gate_c": "primary",
+      "gate_d": "new", "gate_e": "n/a (dup)", "date_source": "url", "dedupe": "dup_deal_id",
+      "verdict": "reject", "reject_reason": "Already tracked as samsungbioepis_ph20_disclosure_2026-07-13; out of window.",
+      "event_key": "samsungbioepis_ph20_disclosure_2026-07-13", "canonical": false, "corroborating_urls": []
+    },
+    {
+      "raw_title": "InventageLab IVL-BioFluidic PCT international patent application completed",
+      "published": "2026-09-29", "lang": "ko", "gate_a": "pass", "gate_b": "pass", "gate_c": "primary",
+      "gate_d": "new", "gate_e": "n/a (dup)", "date_source": "url", "dedupe": "dup_deal_id",
+      "verdict": "reject", "reject_reason": "Already tracked as inventagelab_pct-patent_2026-09-29; out of window.",
+      "event_key": "inventagelab_pct-patent_2026-09-29", "canonical": false, "corroborating_urls": []
+    },
+    {
+      "raw_title": "G2G Bio InnoBioLAMP 750mg/mL concentration disclosure / PODD 2026 unveiling",
+      "published": "2026-08-05 / 2026-10-14", "lang": "ko", "gate_a": "pass", "gate_b": "pass", "gate_c": "primary",
+      "gate_d": "new", "gate_e": "n/a (dup)", "date_source": "url", "dedupe": "dup_deal_id",
+      "verdict": "reject", "reject_reason": "Already tracked as g2gbio_innobiolamp_concentration-disclosure_2026-08-05 and g2gbio_innobiolamp_podd2026-announcement_2026-10-14; out of window.",
+      "event_key": "g2gbio_innobiolamp_concentration-disclosure_2026-08-05", "canonical": false, "corroborating_urls": []
+    },
+    {
+      "raw_title": "Rybrevant Faspro (amivantamab + hyaluronidase-lpuj) HNSCC accelerated approval",
+      "published": "2026-11-05", "lang": "en", "gate_a": "pass", "gate_b": "pass", "gate_c": "primary",
+      "gate_d": "new", "gate_e": "n/a (dup)", "date_source": "url", "dedupe": "dup_deal_id",
+      "verdict": "reject", "reject_reason": "Already tracked as halozyme_janssen_rybrevant-faspro_hnscc-approval_2026-11-05; out of window.",
+      "event_key": "halozyme_janssen_rybrevant-faspro_hnscc-approval_2026-11-05", "canonical": false, "corroborating_urls": []
+    },
+    {
+      "raw_title": "Halozyme-GSK oncology SC targets collaboration",
+      "published": "2026-05", "lang": "en", "gate_a": "pass", "gate_b": "pass", "gate_c": "primary",
+      "gate_d": "new", "gate_e": "n/a (dup)", "date_source": "url", "dedupe": "dup_deal_id",
+      "verdict": "reject", "reject_reason": "Already tracked as halozyme_gsk_2026-05; out of window.",
+      "event_key": "halozyme_gsk_2026-05", "canonical": false, "corroborating_urls": []
+    },
+    {
+      "raw_title": "Halozyme-Takeda vedolizumab ENHANZE deal",
+      "published": "2026-01-08", "lang": "en", "gate_a": "pass", "gate_b": "pass", "gate_c": "primary",
+      "gate_d": "new", "gate_e": "n/a (dup)", "date_source": "url", "dedupe": "dup_deal_id",
+      "verdict": "reject", "reject_reason": "Already tracked as halozyme_takeda_vedolizumab_2026-01-08; out of window.",
+      "event_key": "halozyme_takeda_vedolizumab_2026-01-08", "canonical": false, "corroborating_urls": []
+    },
+    {
+      "raw_title": "Halozyme-argenx ENHANZE expansion (additional exclusive targets)",
+      "published": "2026-10-06", "lang": "en", "gate_a": "pass", "gate_b": "pass", "gate_c": "primary",
+      "gate_d": "new", "gate_e": "n/a (dup)", "date_source": "url", "dedupe": "dup_deal_id",
+      "verdict": "reject", "reject_reason": "Already tracked as halozyme_argenx_enhanze-expansion-eight-targets_2026-10-06; out of window.",
+      "event_key": "halozyme_argenx_enhanze-expansion-eight-targets_2026-10-06", "canonical": false, "corroborating_urls": []
+    },
+    {
+      "raw_title": "Novartis-Lindy Biosciences Microglassification deal",
+      "published": "2024-08", "lang": "en", "gate_a": "pass", "gate_b": "pass", "gate_c": "primary",
+      "gate_d": "new", "gate_e": "n/a (dup)", "date_source": "url", "dedupe": "dup_deal_id",
+      "verdict": "reject", "reject_reason": "Already tracked as lindy_novartis_2024-08; out of window.",
+      "event_key": "lindy_novartis_2024-08", "canonical": false, "corroborating_urls": []
+    },
+    {
+      "raw_title": "Halozyme-Vertex Hypercon license, $15M",
+      "published": "2026-04", "lang": "en", "gate_a": "pass", "gate_b": "pass", "gate_c": "primary",
+      "gate_d": "new", "gate_e": "n/a (dup)", "date_source": "url", "dedupe": "dup_deal_id",
+      "verdict": "reject", "reject_reason": "Already tracked as halozyme_vertex_2026-04; out of window.",
+      "event_key": "halozyme_vertex_2026-04", "canonical": false, "corroborating_urls": []
+    },
+    {
+      "raw_title": "Darzalex Faspro (daratumumab + hyaluronidase-fihj) NDMM combination approval",
+      "published": "2026-01-27", "lang": "en", "gate_a": "pass", "gate_b": "pass", "gate_c": "primary",
+      "gate_d": "new", "gate_e": "n/a (dup)", "date_source": "url", "dedupe": "dup_deal_id",
+      "verdict": "reject", "reject_reason": "Already tracked as halozyme_janssen_darzalex-faspro_ndmm-tie_2026-01-27; out of window.",
+      "event_key": "halozyme_janssen_darzalex-faspro_ndmm-tie_2026-01-27", "canonical": false, "corroborating_urls": []
+    },
+    {
+      "raw_title": "NMPA approval of deutetrabenazine antiviral ('先林达') and linerixibat",
+      "published": "2026-11-26", "lang": "zh", "gate_a": "reject", "gate_b": "n/a", "gate_c": "primary",
+      "gate_d": "n/a", "gate_e": "Fails Gate A -- neither molecule is on the Tier 5 molecule list and neither release mentions an SC concentration/volume angle.",
+      "date_source": "unconfirmed", "dedupe": "new",
+      "verdict": "reject", "reject_reason": "Gate A -- no SC/high-concentration delivery-technology angle; not a tracked molecule.",
+      "event_key": null, "canonical": false, "corroborating_urls": []
+    },
+    {
+      "raw_title": "FDA November 2026 approvals roundup (asundexian, Welgemda/ribitol)",
+      "published": "2026-11", "lang": "en", "gate_a": "reject", "gate_b": "n/a", "gate_c": "secondary",
+      "gate_d": "n/a", "gate_e": "Fails Gate A -- neither drug is SC-delivery-technology relevant or on the Tier 5 molecule list.",
+      "date_source": "unconfirmed", "dedupe": "new",
+      "verdict": "reject", "reject_reason": "Gate A -- out of scope, no delivery-technology angle.",
+      "event_key": null, "canonical": false, "corroborating_urls": []
+    },
+    {
+      "raw_title": "Prime Therapeutics December 2026 FDA decision preview (imsidolimab, imlifidase, anito-cel)",
+      "published": "pending (decisions not yet made)", "lang": "en", "gate_a": "reject", "gate_b": "reject",
+      "gate_c": "secondary", "gate_d": "n/a",
+      "gate_e": "Fails Gate B -- these are pending decision dates, not yet-occurred events, and none of the three molecules is on the Tier 5 molecule list or SC-concentration relevant.",
+      "date_source": "unconfirmed", "dedupe": "new",
+      "verdict": "reject", "reject_reason": "Gate B -- not yet a discrete dated event; also Gate A out of scope.",
+      "event_key": null, "canonical": false, "corroborating_urls": []
+    },
+    {
+      "raw_title": "EMA CHMP meeting highlights, most recent available (8-11 December 2025)",
+      "published": "2025-12-11", "lang": "en", "gate_a": "n/a", "gate_b": "n/a", "gate_c": "primary",
+      "gate_d": "n/a", "gate_e": "Tier 5 regulatory-calendar check -- no Dec 2026 CHMP meeting has occurred yet as of this run (2026-12-07); the only indexed meeting highlights are from Dec 2025. Scanned for Tier 5 molecule list; none of the Dec 2025 batch (Myqorzo, Mnexspike, Anavex) is on the list.",
+      "date_source": "url", "dedupe": "new",
+      "verdict": "context", "reject_reason": "No new CHMP meeting has occurred inside the window; nothing to log. Not a miss -- the December 2026 CHMP meeting (typically 8-11 Dec) had not yet convened as of this run.",
+      "event_key": null, "canonical": false, "corroborating_urls": []
+    },
+    {
+      "raw_title": "MHLW/PMDA batch approval release, most recent available (Dec 2025 re-examination batch, 30 items)",
+      "published": "2025-12-22", "lang": "ja", "gate_a": "n/a", "gate_b": "n/a", "gate_c": "primary",
+      "gate_d": "n/a", "gate_e": "Tier 5 check -- no Dec 2026 MHLW/PMDA omnibus batch found yet; most recent indexed batch is Dec 2025 (re-examination notice, not new approvals). Scanned for Tier 5 molecule list; nothing relevant.",
+      "date_source": "url", "dedupe": "new",
+      "verdict": "context", "reject_reason": "No new Japanese batch approval found inside the window.",
+      "event_key": null, "canonical": false, "corroborating_urls": []
+    },
+    {
+      "raw_title": "FDA Novel Drug Approvals 2026 list / MFDS Dec 2026 approvals list",
+      "published": "n/a (list not yet updated for Dec 2026)", "lang": "en/ko", "gate_a": "n/a", "gate_b": "n/a",
+      "gate_c": "primary", "gate_d": "n/a",
+      "gate_e": "Tier 5 check -- scanned FDA's Novel Drug Approvals 2026 page and MFDS's recent-approvals coverage; neither shows a December 2026 entry yet (monthly tallies lag the month in progress). No Tier 5 molecule found.",
+      "date_source": "url", "dedupe": "new",
+      "verdict": "context", "reject_reason": "Monthly approval lists for Dec 2026 not yet populated at time of search.",
+      "event_key": null, "canonical": false, "corroborating_urls": []
+    }
+  ],
+  "findings": [
+    {
+      "technology": "ENHANZE (rHuPH20)", "company": "Halozyme Therapeutics",
+      "event": "ViiV Healthcare / Halozyme global collaboration and license agreement for ENHANZE, four exclusive HIV drug targets",
+      "date": "2021-06-22", "freshness": "backfill",
+      "source_name": "GSK/ViiV Healthcare press release",
+      "source_url": "https://us.gsk.com/en-us/media/press-releases/viiv-healthcare-and-halozyme-enter-global-collaboration-and-license-agreement-for-enhanze-drug-delivery-technology-to-enable-development-of-ultra-long-acting-medicines-for-hiv/",
+      "confidence": "Primary",
+      "summary": "BACKFILL: ViiV Healthcare and Halozyme entered a global collaboration and license agreement on 2021-06-22 for ENHANZE (rHuPH20), covering four exclusive HIV drug targets, to enable ultra long-acting (3-month+) HIV medicines via large-volume SC dispersal. $40M upfront, up to $175M per target in milestones, mid-single-digit royalties. Logged as competitive context on Halozyme's partner breadth, not as new news.",
+      "summary_ko": "백필: ViiV Healthcare와 Halozyme은 2021-06-22 ENHANZE(rHuPH20)에 대한 글로벌 공동연구·라이선스 계약을 체결했으며, 4개의 독점적 HIV 약물 표적을 포괄하여 대용량 피하 분산을 통한 초장기지속형(3개월 이상) HIV 치료제를 가능하게 한다. 선급금 $40M, 표적당 최대 $175M 마일스톤, 순매출 중간 한 자릿수 로열티. 신규 뉴스가 아닌 Halozyme의 파트너 폭에 대한 경쟁 맥락으로 기록한다.",
+      "conflicts_with": null
+    }
+  ]
+}
