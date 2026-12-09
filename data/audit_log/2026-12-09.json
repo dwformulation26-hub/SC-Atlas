@@ -1,0 +1,193 @@
+{
+  "run_date": "2026-12-09",
+  "window": {
+    "from": "2026-12-08T09:08:39+09:00",
+    "to": "2026-12-09T09:10:00+09:00",
+    "tz": "Asia/Seoul",
+    "extended": false,
+    "note": "Normal weekday run (Wednesday, no gap since Tuesday 2026-12-08's run). ~24h window, derived from the previous run's audit log completion timestamp."
+  },
+  "queries_run": [
+    {"tier": 1, "lang": "en", "query": "Halozyme ENHANZE Hypercon subcutaneous December 2026"},
+    {"tier": 1, "lang": "en", "query": "Alteogen ALT-B4 Hybrozyme license December 2026"},
+    {"tier": 1, "lang": "en", "query": "(Xeris XeriJect | Lindy Microglassification | Nanoform | Crystalomics | InventageLab | Prestige IDC224) subcutaneous December 2026"},
+    {"tier": 1, "lang": "ko", "query": "할로자임 인핸즈 하이퍼콘 고농도 12월"},
+    {"tier": 1, "lang": "ko", "query": "알테오젠 ALT-B4 기술수출 12월 2026"},
+    {"tier": 1, "lang": "ko", "query": "삼성바이오에피스 셀트리온 SC 제형 고농도"},
+    {"tier": 2, "lang": "en", "query": "\"high concentration subcutaneous injection\" December 2026"},
+    {"tier": 2, "lang": "en", "query": "\"ultra-concentrated antibody formulation\" 2026"},
+    {"tier": 2, "lang": "en", "query": "\"high concentration injection\" biologics deal December 2026"},
+    {"tier": 2, "lang": "en", "query": "\"high concentration suspension injection technology\""},
+    {"tier": 2, "lang": "en", "query": "subcutaneous biologics delivery platform deal December 2026"},
+    {"tier": 2, "lang": "en", "query": "hyaluronidase SC formulation deal 2026"},
+    {"tier": 2, "lang": "ko", "query": "고농도 주사 기술 고농축 현탁 주사 기술 2026"},
+    {"tier": 3, "lang": "en", "query": "Dupixent dupilumab subcutaneous high concentration December 2026"},
+    {"tier": 3, "lang": "ko", "query": "듀피젠트 피하주사 고농도"},
+    {"tier": 4, "lang": "ko", "query": "알테오젠 셀트리온 삼성바이오에피스 삼성바이오로직스 기술이전 공시 12월"},
+    {"tier": 4, "lang": "ko", "query": "식약처 고농도 피하주사 허가"},
+    {"tier": 4, "lang": "ko", "query": "특허청 히알루로니다제 고농도 제형"},
+    {"tier": 4, "lang": "ko", "query": "국산 고농도 항체 제형 기술수출"},
+    {"tier": 5, "lang": "en", "query": "CHMP meeting highlights December 2026"},
+    {"tier": 5, "lang": "ja", "query": "MHLW PMDA 新薬 一斉承認 2026年12月"},
+    {"tier": 5, "lang": "en", "query": "FDA Novel Drug Approvals 2026 biological approvals December"},
+    {"tier": 5, "lang": "ko", "query": "식약처 의약품 허가 목록 2026년 12월"},
+    {"tier": 5, "lang": "zh", "query": "NMPA 药品批准 2026年12月"},
+    {"tier": 0, "lang": "ko", "query": "알테오젠 OR 할로자임 OR 셀트리온 OR 삼성바이오에피스 12월 8일 12월 9일 2026 (supplemental, day-specific)"},
+    {"tier": 0, "lang": "en", "query": "Halozyme Alteogen Celltrion Samsung Bioepis news December 8 9 2026 (supplemental, day-specific)"},
+    {"tier": 0, "lang": "en", "query": "Henlius subcutaneous high concentration deal December 2026 (supplemental, untracked-coverage check)"},
+    {"tier": 0, "lang": "en", "query": "Arecor Arestat / Altruist Altru-Con / Chongkundang hyaluronidase subcutaneous 2026 (supplemental)"},
+    {"tier": 0, "lang": "en", "query": "Bambusa BBT001 / Lonza aseptic spray drying / BD Ypsomed Xtraflow 5.5mL subcutaneous 2026 (supplemental)"},
+    {"tier": 0, "lang": "en", "query": "G2G Bio InnoBioLAMP / InventageLab IVL-BioFluidic news December 2026 (supplemental)"},
+    {"tier": 0, "lang": "en", "query": "Halozyme ENHANZE partnered-products page re-read (installed-base check per references/platform-product-base.md)"}
+  ],
+  "candidates": [
+    {
+      "raw_title": "G2G Bio InnoBioLAMP MOU/PODD coverage re-surfacing in generic searches",
+      "published": "2026-07-30 / 2026-08-05 / 2026-10-14", "lang": "ko",
+      "gate_a": "pass", "gate_b": "pass", "gate_c": "primary",
+      "gate_d": "new", "gate_e": "Directly answers the tracker's concentration-vs-volume question for a named platform.",
+      "date_source": "page", "dedupe": "dup_event",
+      "verdict": "reject", "reject_reason": "Already logged as deal_ids 'g2gbio_celltrion_mou_2026-07-30', 'g2gbio_innobiolamp_concentration-disclosure_2026-08-05', 'g2gbio_innobiolamp_podd2026-announcement_2026-10-14'; same events re-surfaced by Tier-1/Tier-2/Tier-0 generic queries, all published well before this run's window.",
+      "event_key": "g2gbio_innobiolamp_recurring", "canonical": false, "corroborating_urls": ["https://m.dailypharm.com/user/news/343410", "https://view.asiae.co.kr/article/2026073014453141023"]
+    },
+    {
+      "raw_title": "InventageLab IVL-BioFluidic 500-750 mg/mL nonclinical SC dosing coverage",
+      "published": "2026-10-29 / 2026-11-17", "lang": "ko",
+      "gate_a": "pass", "gate_b": "pass", "gate_c": "secondary",
+      "gate_d": "new", "gate_e": "Direct competitor concentration claim relevant to the tracker's core benchmark question.",
+      "date_source": "page", "dedupe": "dup_event",
+      "verdict": "reject", "reject_reason": "Matches technology row 'inventagelab_ivl_biofluidic' (concentration_text/needle_size already reflect this PODD 2026 disclosure, last_reviewed 2026-11-17); no new facts beyond what is on record.",
+      "event_key": "inventagelab_podd2026", "canonical": false, "corroborating_urls": []
+    },
+    {
+      "raw_title": "Nanoform non-aqueous suspensions >400 mg/mL / 18-month stability (BioPharm International interviews)",
+      "published": "2026-10-29", "lang": "en",
+      "gate_a": "pass", "gate_b": "pass", "gate_c": "secondary",
+      "gate_d": "new", "gate_e": "Head-to-head concentration/stability claim against ENHANZE-enabled Herceptin Hylecta, directly on the tracker's question.",
+      "date_source": "url", "dedupe": "dup_url",
+      "verdict": "reject", "reject_reason": "Already logged as deal_id 'nanoform_aaps-pharmsci360_18month-stability_2026-10-30'; same source URLs re-surfaced by Tier-2 generic queries.",
+      "event_key": "nanoform_aaps_pharmsci360_2026-10-30", "canonical": false, "corroborating_urls": []
+    },
+    {
+      "raw_title": "Henlius/Sandoz HLXTE-HAase1001 hyaluronidase option (10-asset biosimilar collaboration)",
+      "published": "2026-08-17", "lang": "en",
+      "gate_a": "pass", "gate_b": "pass", "gate_c": "primary",
+      "gate_d": "new", "gate_e": "Independent hyaluronidase-based SC-conversion platform; bears on competitive landscape.",
+      "date_source": "url", "dedupe": "dup_event",
+      "verdict": "reject", "reject_reason": "Already logged as deal_id 'henlius_sandoz_hlxte-haase1001-option_2026-08-17', flagged:True. Supplemental Henlius query (HLX15-SC, HLX319 Phesgo-SC IND approvals) also re-surfaced only already-tracked Feb/Apr 2026 events (technology rows henlius_hlx15_sc, henlius_hlx319_phesgo_sc).",
+      "event_key": "henlius_sandoz_haase1001", "canonical": false, "corroborating_urls": []
+    },
+    {
+      "raw_title": "Alteogen-Novartis ALT-B4/Hybrozyme option & license agreement (~$3.2B / KRW 4.4T)",
+      "published": "2026-09-02", "lang": "en",
+      "gate_a": "pass", "gate_b": "pass", "gate_c": "primary",
+      "gate_d": "new", "gate_e": "Platform licensing deal directly on the tracker's question of competitive adoption.",
+      "date_source": "url", "dedupe": "dup_event",
+      "verdict": "reject", "reject_reason": "Already logged on the 'alt-b4_hybrozyme' row from prior runs; resurfaced by Tier-1/Tier-2/Tier-4/Tier-0 queries with no new terms disclosed.",
+      "event_key": "alteogen_novartis_2026-09-02", "canonical": false, "corroborating_urls": []
+    },
+    {
+      "raw_title": "Harvard/Mitragotri Lab choline-tryptophan ionic liquid (CHAT) excipient, infliximab >200 mg/mL",
+      "published": "2026 (Advanced Healthcare Materials / Advanced Materials)", "lang": "en",
+      "gate_a": "pass", "gate_b": "pass", "gate_c": "primary",
+      "gate_d": "new", "gate_e": "Non-enzyme chemical route to high-concentration SC delivery, directly relevant to the tracker's question.",
+      "date_source": "unconfirmed", "dedupe": "dup_event",
+      "verdict": "reject", "reject_reason": "Matches existing technology row 'academic_ionic_liquid_chat'; no new deal_id-worthy event beyond what's on record.",
+      "event_key": "academic_ionic_liquid_chat_2026", "canonical": false, "corroborating_urls": []
+    },
+    {
+      "raw_title": "BD/Ypsomed Neopak XtraFlow 5.5 mL syringe / YpsoMate 5.5 autoinjector partnership expansion",
+      "published": "2026-01-21", "lang": "en",
+      "gate_a": "pass", "gate_b": "pass", "gate_c": "primary",
+      "gate_d": "new", "gate_e": "Device-side response to large-volume/high-dose SC delivery, directly on the tracker's question.",
+      "date_source": "url", "dedupe": "dup_event",
+      "verdict": "reject", "reject_reason": "Already logged as deal_id 'bd_ypsomed_xtraflow-5-5ml_2026-01-21' under technology row 'bd_ypsomed_xtraflow_5-5ml'; resurfaced by supplemental device-focused query.",
+      "event_key": "bd_ypsomed_xtraflow_2026-01-21", "canonical": false, "corroborating_urls": []
+    },
+    {
+      "raw_title": "Halozyme ENHANZE partnered-products page re-read (installed-base check per references/platform-product-base.md) -- 21 product/region entries across 10 molecules, including Opdivo SC (EU)",
+      "published": "page undated, entries dated 2024-2025", "lang": "en",
+      "gate_a": "pass", "gate_b": "pass", "gate_c": "primary",
+      "gate_d": "new", "gate_e": "Direct check of the installed-base source-of-record per Tier 5/platform-product-base.md practice, to catch an 11th product before trade press does.",
+      "date_source": "page", "dedupe": "dup_event",
+      "verdict": "reject", "reject_reason": "All 21 entries map to the 10 molecules already in the platform-product-base.md table; the one entry not literally on the prior 10-row digest list (Opdivo SC, EU, nivolumab+hyaluronidase) is already logged as deal_id 'halozyme_bms_opdivo-sc-eu-approval_2025-05-28' (EC approval 2025-05-28). No 11th molecule family found.",
+      "event_key": "enhanze_installed_base_recheck_2026-12-09", "canonical": false, "corroborating_urls": ["https://halozyme.com/drug-delivery-technologies/enhanze/partners.php"]
+    },
+    {
+      "raw_title": "Celltrion chairman statement on developing Halozyme-hyaluronidase-based SC platform",
+      "published": "undated in search results (likely 2026, exact date not resolved)", "lang": "ko",
+      "gate_a": "pass", "gate_b": "reject", "gate_c": "secondary",
+      "gate_d": "n/a", "gate_e": "n/a -- rejected at Gate B",
+      "date_source": "unconfirmed", "dedupe": "new",
+      "verdict": "reject", "reject_reason": "Gate B/1.5.1: on-the-record company statement but no resolvable publication date in this run's search results (no URL date pattern, no second-source corroboration found); cannot be logged with a confirmed date and is not plausibly inside the window given surrounding context (predates the already-tracked Celltrion/G2GBio MOU of 2026-07-30). Not pursued further to stay within query budget.",
+      "event_key": null, "canonical": false, "corroborating_urls": []
+    },
+    {
+      "raw_title": "General subcutaneous/high-concentration review and market-trend articles (viscosity-reduction reviews, mAbs 2023 review, eLife 2023 MS-Hu6 study, CMI Harvard ionic-liquid publication pages)",
+      "published": "various, 2018-2026, undated", "lang": "en",
+      "gate_a": "pass", "gate_b": "reject", "gate_c": "secondary",
+      "gate_d": "n/a", "gate_e": "n/a -- rejected at Gate B",
+      "date_source": "unconfirmed", "dedupe": "new",
+      "verdict": "reject", "reject_reason": "Gate B: undated review/explainer articles and general background literature with no discrete dated event (deal, approval, filing, trial, publication) inside or near the window.",
+      "event_key": null, "canonical": false, "corroborating_urls": []
+    },
+    {
+      "raw_title": "Dupixent (dupilumab) Korean/US/EU label and prescribing-information pages",
+      "published": "various (current label revisions)", "lang": "en/ko",
+      "gate_a": "reject", "gate_b": "n/a", "gate_c": "n/a",
+      "gate_d": "n/a", "gate_e": "n/a -- rejected at Gate A",
+      "date_source": "unconfirmed", "dedupe": "new",
+      "verdict": "reject", "reject_reason": "Gate A: routine label/prescribing-information pages for the existing 150-175 mg/mL benchmark formulation (200mg/1.14mL and 300mg/2mL presentations), no new concentration/device/formulation claim.",
+      "event_key": null, "canonical": false, "corroborating_urls": []
+    },
+    {
+      "raw_title": "CHMP meeting highlights -- most recent published meeting (8-11 December 2025)",
+      "published": "2025-12-11", "lang": "en",
+      "gate_a": "n/a", "gate_b": "n/a", "gate_c": "primary",
+      "gate_d": "n/a", "gate_e": "n/a -- Tier 5 molecule scan, nothing found in window",
+      "date_source": "url", "dedupe": "new",
+      "verdict": "reject", "reject_reason": "No December 2026 CHMP meeting highlights are published yet as of this run's capture time (2026-12-09); scanned the most recently available (Dec 2025) meeting's molecule list against the Tier 5 roster (pembrolizumab, nivolumab, atezolizumab, ocrelizumab, daratumumab, amivantamab, efgartigimod alfa, pertuzumab+trastuzumab, trastuzumab, rituximab, immune globulin 10%, dupilumab, lecanemab, isatuximab) -- no match (positive opinion reported: depemokimab/Exdensur; unrelated).",
+      "event_key": null, "canonical": false, "corroborating_urls": []
+    },
+    {
+      "raw_title": "MHLW/PMDA batch approval releases -- most recent found dated Aug/Sep 2026",
+      "published": "2026-08-24 / 2026-09-16", "lang": "ja",
+      "gate_a": "n/a", "gate_b": "n/a", "gate_c": "primary",
+      "gate_d": "n/a", "gate_e": "n/a -- Tier 5 molecule scan, nothing found in window",
+      "date_source": "url", "dedupe": "new",
+      "verdict": "reject", "reject_reason": "No December 2026 MHLW/PMDA batch-approval release found; most recent indexed batches are Aug 24 and Sep 16, 2026 (the Sep 16 batch includes Keytruda SC, already tracked per the Incident Log). No November/December batch indexed yet in this run's search results. Scanned anyway per standing Tier 5 rule.",
+      "event_key": null, "canonical": false, "corroborating_urls": []
+    },
+    {
+      "raw_title": "FDA Novel Drug Approvals 2026 / Biological Approvals -- no December-dated entries surfaced",
+      "published": "page exists, no December entries indexed", "lang": "en",
+      "gate_a": "n/a", "gate_b": "n/a", "gate_c": "primary",
+      "gate_d": "n/a", "gate_e": "n/a -- Tier 5 molecule scan, nothing found in window",
+      "date_source": "unconfirmed", "dedupe": "new",
+      "verdict": "reject", "reject_reason": "FDA's own Novel Drug Approvals 2026 and Biological Approvals pages exist but no entries dated inside this run's window were returned by search; no Tier 5 molecule/brand name found in a December 2026 context. Checked per standing Tier 5 rule.",
+      "event_key": null, "canonical": false, "corroborating_urls": []
+    },
+    {
+      "raw_title": "MFDS (식약처) 의약품 허가 목록, December 2026",
+      "published": "not yet published", "lang": "ko",
+      "gate_a": "n/a", "gate_b": "n/a", "gate_c": "n/a",
+      "gate_d": "n/a", "gate_e": "n/a -- Tier 5 molecule scan, nothing found in window",
+      "date_source": "unconfirmed", "dedupe": "new",
+      "verdict": "reject", "reject_reason": "December 2026 MFDS approvals list not yet published as of this run's capture time (2026-12-09); monthly aggregation lags month-end. No Tier 5 molecule name found in any currently available list. Checked anyway per standing Tier 5 rule.",
+      "event_key": null, "canonical": false, "corroborating_urls": []
+    },
+    {
+      "raw_title": "NMPA 药品批准, December 2026 -- most recent found dated late Nov 2026",
+      "published": "2026-11-25 / 2026-11-26", "lang": "zh",
+      "gate_a": "n/a", "gate_b": "n/a", "gate_c": "primary",
+      "gate_d": "n/a", "gate_e": "n/a -- Tier 5 molecule scan, nothing found in window",
+      "date_source": "url", "dedupe": "new",
+      "verdict": "reject", "reject_reason": "Most recent NMPA approvals found are 2026-11-25 (Roche obinutuzumab, Gazyva-equivalent) and 2026-11-26 (Jiaxing Andikang baloxavir), neither a Tier 5 tracked molecule nor SC-concentration-relevant. No December 2026 NMPA approval list indexed yet. Checked anyway per standing Tier 5 rule.",
+      "event_key": null, "canonical": false, "corroborating_urls": []
+    }
+  ],
+  "findings": [],
+  "tier5_comparison_note": "Tier 5 (queries 20-24) surfaced nothing a name-search query missed this run, and vice versa: no tracked-molecule regulatory decision was found in any channel (EMA/MHLW/FDA/MFDS/NMPA) inside the window -- all five regulators' December 2026 batch/monthly lists are simply not yet published/indexed as of 2026-12-09 capture time, consistent with the Incident Log's pattern of batch releases landing with a lag. Zero comparative signal either way this run, same as 2026-12-08.",
+  "tracked_technologies_with_no_in_window_items": ["xeriject", "microglassification", "enhanze", "hypercon", "alt-b4_hybrozyme", "genentech_unbranded_sc", "academic_spray_dried", "celltrion_herzuma_sc", "prestige_biopharma_idc224", "inventagelab_ivl_biofluidic", "samsungbio_s-hicon", "wuxibio_wuxihigh2", "chengdu_rongsheng_tiantan_weian", "snapshot_surfbio", "nanoform_nanoforming", "crystalomics_althea", "academic_solvent_dehydration_hydrogel", "sanofi_sarclisa_escena_sc", "brl_hc_sc_platform", "samsungbioepis_ph20_sc", "g2gbio_innobiolamp", "alphamab_sc_hc_platform", "eisai_biogen_leqembi_iqlik_sc", "huonslab_hydiffuze", "amicogen_hyaluronidase", "academic_ionic_liquid_chat", "arecor_arestat", "gc_viscosity_excipient", "altruist_altru_con", "chongkundang_ph20_sc", "henlius_hlx15_sc", "bambusa_bbt001", "lonza_aseptic_spray_drying", "henlius_hlx02_sc", "henlius_hlx319_phesgo_sc", "bd_ypsomed_xtraflow_5-5ml", "henlius_hlxte_haase1001"],
+  "new_competitor_identified": false
+}
