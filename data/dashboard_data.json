@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T00:14:11+00:00",
+  "generated_at": "2026-12-10T00:14:32+00:00",
   "generated_from": {
     "technologies": "technologies_db.py",
     "deals": "deals_db.py"
@@ -71,7 +71,7 @@
     "tracked": 39,
     "comparable": 18,
     "commercial": 9,
-    "deals_tracked": 134,
+    "deals_tracked": 135,
     "flagged_deals": 15
   },
   "internal_targets": [
@@ -1002,6 +1002,22 @@
       "date_added": "2026-07-12",
       "last_reviewed": "2026-09-17",
       "deals": [
+        {
+          "deal_id": "halozyme_abbvie_enhanze-immunology-multitarget_2026-12-07",
+          "partner": "AbbVie",
+          "deal_type": "Licensing/Collaboration",
+          "date": "2026-12-07",
+          "date_sort_key": 20261207,
+          "summary": "BACKFILL: event falls outside this run's ~24h search window (2026-12-09T09:10 KST to 2026-12-10T09:12 KST; published 2026-12-07 08:00 ET, found during this run's routine Tier-1/Tier-2 ENHANZE sweep). Halozyme announced a new global collaboration and license agreement with AbbVie granting rights to develop, and potentially commercialize, subcutaneous formulations -- as monotherapy or in combination regimens -- for multiple immunology targets using ENHANZE (rHuPH20). Per the press release, Halozyme will receive an upfront payment and is eligible for milestone payments and royalties on net sales of any resulting ENHANZE-enabled products; specific amounts, the number/identity of targets, and exclusivity were not disclosed. AbbVie first licensed ENHANZE in 2015 (per contemporaneous reporting: an initial $23M payment plus milestones of about $130M per target for up to nine targets); this 2026 agreement is a separate, newly signed deal, not a restatement of those 2015 terms. CEO Helen Torley described ENHANZE as 'the gold standard for rapid, large-volume subcutaneous delivery.' Extends ENHANZE's 2026 licensee activity (already tracked: GSK, Incyte, Takeda/Entyvio, Vertex/Hypercon, argenx's eight-target expansion) with a renewed, newly-signed commitment from one of its original 2015 partners.",
+          "molecule": "Undisclosed (multiple immunology targets)",
+          "source_name": "Halozyme (PR Newswire)",
+          "source_url": "https://www.prnewswire.com/news-releases/halozyme-announces-global-collaboration-and-license-agreement-with-abbvie-to-develop-subcutaneous-formulations-for-multiple-immunology-targets-using-its-enhanze-technology-302958429.html",
+          "relevance": "Medium",
+          "confidence": "Primary",
+          "flagged": false,
+          "new_in_digest": false,
+          "summary_ko": "백필: 이번 실행의 약 24시간 조사 기간(한국시간 2026-12-09T09:10 ~ 2026-12-10T09:12) 밖의 사건이다(발표일 2026-12-07 미국 동부시간 08:00; 정규 Tier-1/Tier-2 ENHANZE 스윕에서 확인됨). Halozyme이 ENHANZE(rHuPH20)를 활용해 다수의 면역학(immunology) 표적에 대한 피하(SC) 제형을 단독요법 또는 병용요법으로 개발하고 잠재적으로 상업화할 권리를 부여하는 신규 글로벌 공동연구 및 라이선스 계약을 AbbVie와 체결했다고 발표했다. 보도자료에 따르면 Halozyme은 선급금을 받으며, 그 결과로 나오는 ENHANZE 기반 제품의 순매출에 대한 마일스톤 지급과 로열티를 받을 자격이 있다. 구체적인 금액, 표적의 수·정체, 독점 여부는 공개되지 않았다. AbbVie는 2015년 ENHANZE를 처음 라이선스했으며(당시 보도에 따르면 초기 $23M 지급 + 최대 9개 표적에 대해 표적당 약 $130M의 마일스톤), 2026년의 이번 계약은 별도로 새로 체결된 계약이며 2015년 조건의 재확인이 아니다. Halozyme CEO Helen Torley는 ENHANZE를 '신속하고 대용량(large-volume)인 피하 전달의 금표준(gold standard)'이라고 설명했다. 이는 ENHANZE의 2026년 라이선스 활동(이미 추적 중인 GSK, Incyte, Takeda/Entyvio, Vertex/Hypercon, argenx의 8개 표적 확장)에 더해, 2015년 원년 파트너 중 한 곳인 AbbVie와 새로 체결된 관계 갱신을 추가한다."
+        },
         {
           "deal_id": "halozyme_msd_germany-injunction-reversed_2026-11-19",
           "partner": "Merck (MSD) -- adversarial (litigation)",
@@ -3116,6 +3132,24 @@
   ],
   "recent_activity": [
     {
+      "deal_id": "halozyme_abbvie_enhanze-immunology-multitarget_2026-12-07",
+      "partner": "AbbVie",
+      "deal_type": "Licensing/Collaboration",
+      "date": "2026-12-07",
+      "date_sort_key": 20261207,
+      "summary": "BACKFILL: event falls outside this run's ~24h search window (2026-12-09T09:10 KST to 2026-12-10T09:12 KST; published 2026-12-07 08:00 ET, found during this run's routine Tier-1/Tier-2 ENHANZE sweep). Halozyme announced a new global collaboration and license agreement with AbbVie granting rights to develop, and potentially commercialize, subcutaneous formulations -- as monotherapy or in combination regimens -- for multiple immunology targets using ENHANZE (rHuPH20). Per the press release, Halozyme will receive an upfront payment and is eligible for milestone payments and royalties on net sales of any resulting ENHANZE-enabled products; specific amounts, the number/identity of targets, and exclusivity were not disclosed. AbbVie first licensed ENHANZE in 2015 (per contemporaneous reporting: an initial $23M payment plus milestones of about $130M per target for up to nine targets); this 2026 agreement is a separate, newly signed deal, not a restatement of those 2015 terms. CEO Helen Torley described ENHANZE as 'the gold standard for rapid, large-volume subcutaneous delivery.' Extends ENHANZE's 2026 licensee activity (already tracked: GSK, Incyte, Takeda/Entyvio, Vertex/Hypercon, argenx's eight-target expansion) with a renewed, newly-signed commitment from one of its original 2015 partners.",
+      "molecule": "Undisclosed (multiple immunology targets)",
+      "source_name": "Halozyme (PR Newswire)",
+      "source_url": "https://www.prnewswire.com/news-releases/halozyme-announces-global-collaboration-and-license-agreement-with-abbvie-to-develop-subcutaneous-formulations-for-multiple-immunology-targets-using-its-enhanze-technology-302958429.html",
+      "relevance": "Medium",
+      "confidence": "Primary",
+      "flagged": false,
+      "new_in_digest": false,
+      "summary_ko": "백필: 이번 실행의 약 24시간 조사 기간(한국시간 2026-12-09T09:10 ~ 2026-12-10T09:12) 밖의 사건이다(발표일 2026-12-07 미국 동부시간 08:00; 정규 Tier-1/Tier-2 ENHANZE 스윕에서 확인됨). Halozyme이 ENHANZE(rHuPH20)를 활용해 다수의 면역학(immunology) 표적에 대한 피하(SC) 제형을 단독요법 또는 병용요법으로 개발하고 잠재적으로 상업화할 권리를 부여하는 신규 글로벌 공동연구 및 라이선스 계약을 AbbVie와 체결했다고 발표했다. 보도자료에 따르면 Halozyme은 선급금을 받으며, 그 결과로 나오는 ENHANZE 기반 제품의 순매출에 대한 마일스톤 지급과 로열티를 받을 자격이 있다. 구체적인 금액, 표적의 수·정체, 독점 여부는 공개되지 않았다. AbbVie는 2015년 ENHANZE를 처음 라이선스했으며(당시 보도에 따르면 초기 $23M 지급 + 최대 9개 표적에 대해 표적당 약 $130M의 마일스톤), 2026년의 이번 계약은 별도로 새로 체결된 계약이며 2015년 조건의 재확인이 아니다. Halozyme CEO Helen Torley는 ENHANZE를 '신속하고 대용량(large-volume)인 피하 전달의 금표준(gold standard)'이라고 설명했다. 이는 ENHANZE의 2026년 라이선스 활동(이미 추적 중인 GSK, Incyte, Takeda/Entyvio, Vertex/Hypercon, argenx의 8개 표적 확장)에 더해, 2015년 원년 파트너 중 한 곳인 AbbVie와 새로 체결된 관계 갱신을 추가한다.",
+      "technology_id": "enhanze",
+      "technology_name": "ENHANZE (rHuPH20)"
+    },
+    {
       "deal_id": "halozyme_msd_germany-injunction-reversed_2026-11-19",
       "partner": "Merck (MSD) -- adversarial (litigation)",
       "deal_type": "IP/Patent litigation (preliminary injunction reversed on appeal)",
@@ -3366,24 +3400,6 @@
       "summary_ko": "백필: 이번 실행의 약 24시간 조사 기간 밖의 사건이다(2026-10-06 미국 동부시간 발표; 이번 실행의 Tier-1 ENHANZE 스윕에서 2026-10-15 확인). Halozyme(할로자임)이 argenx와의 글로벌 공동연구 및 라이선스 계약을 확장해, 신규 독점 표적 2건을 추가하며 argenx의 ENHANZE(rHuPH20) 독점 접근 표적 수를 6개에서 8개로 늘렸다고 발표했다. 보도자료에 따르면 Halozyme은 마일스톤 지급과 ENHANZE 기반 피하(SC) 제품의 순매출에 대한 로열티를 받을 자격이 있으며, 신규 표적 2건의 구체적 정체와 계약 조건(선급금, 마일스톤 규모)은 공개되지 않았다. 이는 ENHANZE의 2026년 라이선스 활동(이미 추적 중인 GSK, Incyte, Takeda/Entyvio, Vertex/Hypercon)에 더해, 기존 표적 수 기준 최대 파트너사인 argenx와의 관계를 넓힌 것이다. 새로운 농도·용량 수치는 공개되지 않았다 -- 이는 제형 과학이 아니라 플랫폼 라이선싱 폭의 확장 사안이다.",
       "technology_id": "enhanze",
       "technology_name": "ENHANZE (rHuPH20)"
-    },
-    {
-      "deal_id": "bambusa_bbt001_sc-dosing-initiated_2026-10-01",
-      "partner": "N/A (company's own clinical program)",
-      "deal_type": "Clinical trial dosing initiation",
-      "date": "2026-10-01",
-      "date_sort_key": 20261001,
-      "summary": "BACKFILL: Bambusa Therapeutics announced (2026-10-01) that the first patient has been dosed in the subcutaneous cohort of its ongoing global Phase 1b/2a trial of BBT001 in atopic dermatitis, following earlier healthy-volunteer SC data and positive intravenous proof-of-concept results. BBT001 is a half-life-extended bispecific antibody blocking IL-4Rα and IL-31 -- IL-4Rα is the same primary target as dupilumab (Dupixent), making this a direct mechanistic competitor to this tracker's reference product, now moving into clinic with its own high-concentration SC formulation rather than Dupixent's conventional liquid formulation. No concentration figure (mg/mL) or delivery-technology details (particle, enzyme, co-formulation) disclosed. Not previously tracked; logged as a new technology entry (bambusa_bbt001). One day before this run's research window opened (2026-10-05 09:11 KST); logged as backfill, not fresh.",
-      "molecule": "BBT001 (half-life-extended anti-IL-4Rα/IL-31 bispecific antibody)",
-      "source_name": "Bambusa Therapeutics (PR Newswire)",
-      "source_url": "https://www.prnewswire.com/news-releases/bambusa-therapeutics-initiates-subcutaneous-dosing-of-bbt001-in-atopic-dermatitis-following-compelling-intravenous-proof-of-concept-data-302895497.html",
-      "relevance": "Medium",
-      "confidence": "Primary",
-      "flagged": false,
-      "new_in_digest": false,
-      "summary_ko": "백필: Bambusa Therapeutics는 2026-10-01 발표를 통해, 진행 중인 아토피 피부염 대상 글로벌 1b/2a상에서 피하(SC) 코호트의 첫 환자 투약을 완료했다고 밝혔다. 이는 앞서 보고된 건강한 지원자 대상 SC 데이터 및 긍정적인 정맥주사 개념증명 결과에 이어진 것이다. BBT001은 IL-4Rα와 IL-31을 모두 차단하는 반감기 연장 이중특이항체로, IL-4Rα는 듀필루맙(Dupixent)의 주요 표적과 동일하여 본 트래커의 기준 제품과 직접적인 기전 경쟁 관계에 있으며, 이제 Dupixent의 통상적인 액상 제형이 아닌 자체 고농도 SC 제형으로 임상에 진입했다. 농도 수치(mg/mL)나 전달 기술(입자, 효소, 복합 제형) 세부사항은 공개되지 않았다. 이전에 추적되지 않았으며, 신규 기술 항목(bambusa_bbt001)으로 기록한다. 이번 실행의 조사 기간 시작(2026-10-05 09:11 KST) 하루 전이므로 신규가 아닌 백필로 기록한다.",
-      "technology_id": "bambusa_bbt001",
-      "technology_name": "BBT001 (half-life-extended bispecific, high-concentration SC formulation)"
     }
   ]
 }
