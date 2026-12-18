@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T00:12:49+00:00",
+  "generated_at": "2026-12-18T00:18:57+00:00",
   "generated_from": {
     "technologies": "technologies_db.py",
     "deals": "deals_db.py"
@@ -71,7 +71,7 @@
     "tracked": 39,
     "comparable": 18,
     "commercial": 9,
-    "deals_tracked": 137,
+    "deals_tracked": 138,
     "flagged_deals": 15
   },
   "internal_targets": [
@@ -2853,6 +2853,22 @@
       "last_reviewed": "2026-07-14",
       "deals": [
         {
+          "deal_id": "celltrion_herzuma-sc_eu-chmp-positive-opinion_2026-12-14",
+          "partner": "N/A (EU regulatory procedure)",
+          "deal_type": "Regulatory recommendation (CHMP positive opinion)",
+          "date": "2026-12-14",
+          "date_sort_key": 20261214,
+          "summary": "BACKFILL: event falls outside this run's ~24h search window (2026-12-17T09:08:35 KST to 2026-12-18T09:13:51 KST; event published 2026-12-14, found via this run's routine Tier-1 Celltrion/Samsung Bioepis SC-platform sweep and a same-day-named follow-up search). date_source: url -- publication date confirmed via YYYY/MM/DD and YYYYMMDD path/id patterns independently across multiple outlets (news2day x2, bizwatch, mtn.co.kr, mt.co.kr/thebio, biospectator, kormedi), all dated 2026-12-14. The European Medicines Agency's Committee for Medicinal Products for Human Use (CHMP) adopted a positive opinion recommending EU marketing authorisation for Herzuma SC (CT-P6 SC), Celltrion's own in-house-hyaluronidase-platform subcutaneous formulation of trastuzumab, covering every indication already approved for IV Herceptin/Herzuma, including early and metastatic breast cancer. This is a line-extension (new pharmaceutical form) procedure for an already-authorised biosimilar, not a new medicine or indication extension, so it is not itemised on EMA's own 7-10 December 2026 CHMP meeting-highlights page (checked directly: that page lists only new medicines and indication extensions, with an unrelated Keytruda dMMR-endometrial-cancer indication extension as its only Tier-5-molecule mention). An extra query for Celltrion's own press release or EMA variation document did not locate one, so confidence is held at Secondary rather than Primary. The opinion rests on the Phase 1 PK/safety/immunogenicity data versus EU-approved Herceptin SC already itemised on this row (deal_id celltrion_herzuma-sc_esmoasia2026-phase1-data_2026-12-07), which met pre-specified Cmax/AUC equivalence criteria; Celltrion states injection time drops to under 5 minutes versus up to 90 minutes for IV dosing. Final marketing authorisation still requires a separate European Commission decision (not yet reported). Celltrion describes CT-P6 SC as the first biosimilar built on its own in-house hyaluronidase platform and says it will pursue sequential global approval/commercialisation. Combined with the EU (filed 2026-04) and Korean (filed 2026-05) marketing-authorisation applications already tracked on this row, this CHMP opinion is the clearest sign yet that Celltrion is approaching EU market entry as a third hyaluronidase-platform competitor alongside Halozyme/ENHANZE and Alteogen/ALT-B4.",
+          "molecule": "Trastuzumab (Herceptin biosimilar)",
+          "source_name": "Money Today (mt.co.kr/thebio)",
+          "source_url": "https://www.mt.co.kr/en/thebio/2026/12/14/2026121408151831313",
+          "relevance": "High",
+          "confidence": "Secondary",
+          "flagged": false,
+          "new_in_digest": false,
+          "summary_ko": "백필: 이번 실행의 약 24시간 조사 기간(한국시간 2026-12-17T09:08:35 ~ 2026-12-18T09:13:51) 밖의 사건이다(사건 발생일 2026-12-14; 정규 Tier-1 셀트리온/삼성바이오에피스 SC 플랫폼 스윕과 당일 지정 후속 검색에서 확인됨). date_source: url -- 뉴스투데이(news2day) 2건, 비즈워치(bizwatch), 머니투데이방송(mtn.co.kr), 머니투데이 더바이오(mt.co.kr/thebio), 바이오스펙테이터, 코메디(kormedi) 등 복수의 독립 매체가 각각 URL/날짜 표기에서 2026-12-14로 일치되게 확인된다. 유럽의약품청(EMA) 산하 약물사용자문위원회(CHMP)는 셀트리온의 자체 히알루로니다제 플랫폼을 적용한 트라스투주맙 피하주사(SC) 제형 허쥬마SC(CT-P6 SC)에 대해 EU 품목허가 승인 권고(positive opinion)를 채택했으며, 초기 유방암과 전이성 유방암을 포함해 기존 정맥주사(IV) 허셉틴/허쥬마가 이미 승인받은 모든 적응증을 대상으로 한다. 이는 이미 허가된 바이오시밀러에 대한 제형(새로운 제약적 형태) 라인 익스텐션 절차이며 신약이나 적응증 확대가 아니므로, EMA 자체의 2026년 12월 7~10일 CHMP 회의 하이라이트 페이지에는 별도로 기재되지 않는다(직접 확인함: 해당 페이지는 신약과 적응증 확대만 기재하며, Tier-5 분자 목록 중에서는 이와 무관한 키트루다의 dMMR 자궁내막암 적응증 확대만 언급된다). 셀트리온 자체 보도자료나 EMA 변경 문서를 찾기 위한 추가 검색을 수행했으나 발견하지 못해, 신뢰도는 1차 출처가 아닌 2차 출처(Secondary)로 유지한다. 이번 권고는 이미 이 행(deal_id celltrion_herzuma-sc_esmoasia2026-phase1-data_2026-12-07)에 기재된, EU 승인 허셉틴SC 대비 1상 PK·안전성·면역원성 데이터(사전 설정한 Cmax/AUC 동등성 기준 충족)에 근거한다. 셀트리온은 투여 시간이 기존 IV 제형의 최대 90분 대비 5분 이내로 단축된다고 밝혔다. 최종 품목허가는 별도의 유럽연합 집행위원회(EC) 결정이 필요하며 아직 보도되지 않았다. 셀트리온은 CT-P6 SC를 자사 자체 히알루로니다제 플랫폼을 적용한 첫 바이오시밀러로 소개하며, 순차적으로 글로벌 허가·상업화를 추진하겠다고 밝혔다. 이미 추적 중인 EU(2026-04 신청) 및 한국(2026-05 신청) 품목허가 신청과 더불어, 이번 CHMP 권고는 셀트리온이 할로자임/ENHANZE, 알테오젠(Alteogen/ALT-B4)에 이어 세 번째 히알루로니다제 플랫폼 경쟁자로서 EU 시장 진입에 가장 가까워졌음을 보여주는 뚜렷한 신호다."
+        },
+        {
           "deal_id": "celltrion_herzuma-sc_esmoasia2026-phase1-data_2026-12-07",
           "partner": "N/A (internal R&D milestone)",
           "deal_type": "Clinical/Regulatory milestone",
@@ -3164,6 +3180,24 @@
   ],
   "recent_activity": [
     {
+      "deal_id": "celltrion_herzuma-sc_eu-chmp-positive-opinion_2026-12-14",
+      "partner": "N/A (EU regulatory procedure)",
+      "deal_type": "Regulatory recommendation (CHMP positive opinion)",
+      "date": "2026-12-14",
+      "date_sort_key": 20261214,
+      "summary": "BACKFILL: event falls outside this run's ~24h search window (2026-12-17T09:08:35 KST to 2026-12-18T09:13:51 KST; event published 2026-12-14, found via this run's routine Tier-1 Celltrion/Samsung Bioepis SC-platform sweep and a same-day-named follow-up search). date_source: url -- publication date confirmed via YYYY/MM/DD and YYYYMMDD path/id patterns independently across multiple outlets (news2day x2, bizwatch, mtn.co.kr, mt.co.kr/thebio, biospectator, kormedi), all dated 2026-12-14. The European Medicines Agency's Committee for Medicinal Products for Human Use (CHMP) adopted a positive opinion recommending EU marketing authorisation for Herzuma SC (CT-P6 SC), Celltrion's own in-house-hyaluronidase-platform subcutaneous formulation of trastuzumab, covering every indication already approved for IV Herceptin/Herzuma, including early and metastatic breast cancer. This is a line-extension (new pharmaceutical form) procedure for an already-authorised biosimilar, not a new medicine or indication extension, so it is not itemised on EMA's own 7-10 December 2026 CHMP meeting-highlights page (checked directly: that page lists only new medicines and indication extensions, with an unrelated Keytruda dMMR-endometrial-cancer indication extension as its only Tier-5-molecule mention). An extra query for Celltrion's own press release or EMA variation document did not locate one, so confidence is held at Secondary rather than Primary. The opinion rests on the Phase 1 PK/safety/immunogenicity data versus EU-approved Herceptin SC already itemised on this row (deal_id celltrion_herzuma-sc_esmoasia2026-phase1-data_2026-12-07), which met pre-specified Cmax/AUC equivalence criteria; Celltrion states injection time drops to under 5 minutes versus up to 90 minutes for IV dosing. Final marketing authorisation still requires a separate European Commission decision (not yet reported). Celltrion describes CT-P6 SC as the first biosimilar built on its own in-house hyaluronidase platform and says it will pursue sequential global approval/commercialisation. Combined with the EU (filed 2026-04) and Korean (filed 2026-05) marketing-authorisation applications already tracked on this row, this CHMP opinion is the clearest sign yet that Celltrion is approaching EU market entry as a third hyaluronidase-platform competitor alongside Halozyme/ENHANZE and Alteogen/ALT-B4.",
+      "molecule": "Trastuzumab (Herceptin biosimilar)",
+      "source_name": "Money Today (mt.co.kr/thebio)",
+      "source_url": "https://www.mt.co.kr/en/thebio/2026/12/14/2026121408151831313",
+      "relevance": "High",
+      "confidence": "Secondary",
+      "flagged": false,
+      "new_in_digest": false,
+      "summary_ko": "백필: 이번 실행의 약 24시간 조사 기간(한국시간 2026-12-17T09:08:35 ~ 2026-12-18T09:13:51) 밖의 사건이다(사건 발생일 2026-12-14; 정규 Tier-1 셀트리온/삼성바이오에피스 SC 플랫폼 스윕과 당일 지정 후속 검색에서 확인됨). date_source: url -- 뉴스투데이(news2day) 2건, 비즈워치(bizwatch), 머니투데이방송(mtn.co.kr), 머니투데이 더바이오(mt.co.kr/thebio), 바이오스펙테이터, 코메디(kormedi) 등 복수의 독립 매체가 각각 URL/날짜 표기에서 2026-12-14로 일치되게 확인된다. 유럽의약품청(EMA) 산하 약물사용자문위원회(CHMP)는 셀트리온의 자체 히알루로니다제 플랫폼을 적용한 트라스투주맙 피하주사(SC) 제형 허쥬마SC(CT-P6 SC)에 대해 EU 품목허가 승인 권고(positive opinion)를 채택했으며, 초기 유방암과 전이성 유방암을 포함해 기존 정맥주사(IV) 허셉틴/허쥬마가 이미 승인받은 모든 적응증을 대상으로 한다. 이는 이미 허가된 바이오시밀러에 대한 제형(새로운 제약적 형태) 라인 익스텐션 절차이며 신약이나 적응증 확대가 아니므로, EMA 자체의 2026년 12월 7~10일 CHMP 회의 하이라이트 페이지에는 별도로 기재되지 않는다(직접 확인함: 해당 페이지는 신약과 적응증 확대만 기재하며, Tier-5 분자 목록 중에서는 이와 무관한 키트루다의 dMMR 자궁내막암 적응증 확대만 언급된다). 셀트리온 자체 보도자료나 EMA 변경 문서를 찾기 위한 추가 검색을 수행했으나 발견하지 못해, 신뢰도는 1차 출처가 아닌 2차 출처(Secondary)로 유지한다. 이번 권고는 이미 이 행(deal_id celltrion_herzuma-sc_esmoasia2026-phase1-data_2026-12-07)에 기재된, EU 승인 허셉틴SC 대비 1상 PK·안전성·면역원성 데이터(사전 설정한 Cmax/AUC 동등성 기준 충족)에 근거한다. 셀트리온은 투여 시간이 기존 IV 제형의 최대 90분 대비 5분 이내로 단축된다고 밝혔다. 최종 품목허가는 별도의 유럽연합 집행위원회(EC) 결정이 필요하며 아직 보도되지 않았다. 셀트리온은 CT-P6 SC를 자사 자체 히알루로니다제 플랫폼을 적용한 첫 바이오시밀러로 소개하며, 순차적으로 글로벌 허가·상업화를 추진하겠다고 밝혔다. 이미 추적 중인 EU(2026-04 신청) 및 한국(2026-05 신청) 품목허가 신청과 더불어, 이번 CHMP 권고는 셀트리온이 할로자임/ENHANZE, 알테오젠(Alteogen/ALT-B4)에 이어 세 번째 히알루로니다제 플랫폼 경쟁자로서 EU 시장 진입에 가장 가까워졌음을 보여주는 뚜렷한 신호다.",
+      "technology_id": "celltrion_herzuma_sc",
+      "technology_name": "Herzuma SC (proprietary hyaluronidase SC platform, CT-P6 SC)"
+    },
+    {
       "deal_id": "halozyme_abbvie_enhanze-immunology-multitarget_2026-12-07",
       "partner": "AbbVie",
       "deal_type": "Licensing/Collaboration",
@@ -3414,24 +3448,6 @@
       "summary_ko": "2026-10-29 정정: FDA가 2026년 10월 15일경(PDUFA 목표일 2026-10-15; 업계지 Healio는 2026-10-16에 승인 보도) Enspryng(사트랄리주맙)을 갑상선안병증(TED) 치료제로 승인했다 -- 정확한 승인일은 두 날짜 사이로 표기한다. 이는 TED에 대한 최초의 가정 내 피하투여 치료 옵션이자 최초의 IL-6 수용체 억제제 승인이며, 2건의 SatraGO 임상시험(SatraGO-2는 주요 평가변수 충족, SatraGO-1은 24주차 주요 평가변수 미충족)에 근거한다. 새로운 전달 기술이나 농도 관련 주장은 공개되지 않았다 -- 이는 이미 시판 중인 Genentech의 피하 사트랄리주맙 제형(2020년 NMOSD 적응증으로 최초 승인)의 신규 적응증 확대이며 새로운 농도 구현 플랫폼이 아니다. 이미 추적 중인 심사 대기 항목을 완결하기 위해서만 기록하며, 신규 발견 항목으로 기록하는 것이 아니다. 기존 요약 유지: 갑상선안병증에 대한 Enspryng(피하 사트랄리주맙)이 우선심사 대상으로 지정되었다. FDA 결정은 2026년 10월경으로 예상된다.",
       "technology_id": "genentech_unbranded_sc",
       "technology_name": "Proprietary SC reformulations (unbranded)"
-    },
-    {
-      "deal_id": "g2gbio_innobiolamp_podd2026-announcement_2026-10-14",
-      "partner": "N/A (company announcement)",
-      "deal_type": "Company statement/guidance (conference presentation plan)",
-      "date": "2026-10-14",
-      "date_sort_key": 20261014,
-      "summary": "BACKFILL: G2G Bio (지투지바이오) said it will officially present its InnoBioLAMP ultra-high-concentration antibody SC platform to global pharmaceutical companies at PODD 2026 (Sheraton Boston, Oct 29-30, 2026). The company reaffirmed its previously disclosed claim (first logged 2026-08-05, deal 'g2gbio_innobiolamp_concentration-disclosure_2026-08-05') of having confirmed feasibility of antibody concentrations of 750 mg/mL or higher, and positioned this against Halozyme's Hypercon (500 mg/mL) and Lindy Biosciences' Microglassification (400 mg/mL). New since the prior disclosure: following BioJapan, the company held partnering meetings with more than 10 global pharmaceutical companies and plans further partnering talks at BIO-Europe; it also stated intent to extend InnoBioLAMP beyond monoclonal antibodies to bispecific antibodies, antibody-drug conjugates (ADCs), and Fc-fusion proteins. Dailypharm (published 2026-10-14, byline reporter, page timestamp confirmed via direct fetch) is the earliest and canonical source; Medigate News (2026-10-16) corroborates but attributes the company statement to 'the 15th,' a one-day discrepancy not resolved by a third source -- noted here as a caveat rather than treated as a conflict, since both sources agree on all facts and figures. Published 2026-10-14, before this run's research window (2026-10-22 09:14 KST to 2026-10-23 09:09 KST) opened, so logged as backfill, not fresh. Company claims only; no independent verification of the 750 mg/mL figure or the partnering-meeting count.",
-      "molecule": "IgG (platform feasibility only; no antibody drug program named)",
-      "source_name": "데일리팜 (Dailypharm); corroborated by 메디게이트뉴스 (Medigate News, 2026-10-16)",
-      "source_url": "https://m.dailypharm.com/user/news/343410",
-      "relevance": "Medium",
-      "confidence": "Secondary",
-      "flagged": false,
-      "new_in_digest": false,
-      "summary_ko": "백필: 지투지바이오(G2G Bio)는 초고농도 항체 피하주사(SC) 플랫폼 'InnoBioLAMP'를 2026년 10월 29~30일 미국 보스턴 쉐라톤 호텔에서 열리는 PODD 2026에서 글로벌 제약사들에 정식으로 공개할 예정이라고 밝혔다. 회사는 앞서 2026-08-05에 처음 공개한(딜 'g2gbio_innobiolamp_concentration-disclosure_2026-08-05') '항체 농도 750 mg/mL 이상 구현 가능성 확인' 주장을 재확인했으며, 이를 Halozyme의 Hypercon(500 mg/mL) 및 Lindy Biosciences의 Microglassification(400 mg/mL)과 비교해 제시했다. 기존 공개 이후 새로 확인된 내용으로는, BioJapan 참가 이후 10개 이상의 글로벌 제약사와 파트너링 미팅을 진행했고 BIO-Europe에서도 추가 파트너링을 계획하고 있다는 점, 그리고 InnoBioLAMP를 단일클론항체(mAb)를 넘어 이중특이항체(bispecific), 항체-약물접합체(ADC), Fc 융합 단백질까지 확장할 계획이라는 점이 있다. 데일리팜(2026-10-14 게재, 기자 바이라인 및 직접 조회로 페이지 타임스탬프 확인됨)을 최초/대표 출처(canonical)로 삼았으며, 메디게이트뉴스(2026-10-16)가 이를 뒷받침하지만 회사 발표 시점을 '15일'로 표기해 하루 차이가 있다 -- 제3의 출처로는 해소되지 않았으나 모든 사실·수치가 일치하므로 상충이 아닌 유의 사항으로 기록한다. 2026-10-14에 게재되어 이번 실행의 조사 기간(한국시간 2026-10-22 09:14 ~ 2026-10-23 09:09)이 시작되기 전이므로, 신규(fresh)가 아닌 백필로 기록한다. 750 mg/mL 수치 및 파트너링 미팅 건수는 회사 주장이며 독립적으로 검증되지 않았다.",
-      "technology_id": "g2gbio_innobiolamp",
-      "technology_name": "InnoBioLAMP"
     }
   ]
 }
