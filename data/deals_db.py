@@ -2565,4 +2565,23 @@ DEALS = [
         'flagged': False,
         'new_in_digest': False,
     },
+    {
+        'deal_id': 'huonslab_hydizyme_mfds-approval_2026-12-17',
+        'technology_id': 'huonslab_hydiffuze',
+        'technology_name': 'HyDiffuse (rHuPH20-based SC delivery platform)',
+        'partner': 'N/A (Korean regulatory approval; drug substance: Panagene, drug product fill/finish: '
+                   'Humedix)',
+        'deal_type': 'Regulatory approval',
+        'date': '2026-12-17',
+        'summary': "BACKFILL: event published 2026-12-17, about 18 hours before this run's research window opened (2026-12-18T09:13:51 KST); surfaced during the routine Tier-1 Korean hyaluronidase sweep, not previously tracked. Huons Lab (Huons Global subsidiary) announced it received Korean MFDS marketing authorization for HYDIZYME (하이디자임주, HLB3-002), a standalone recombinant human hyaluronidase injection -- the enzyme-only, low-concentration-use counterpart to the company's high-concentration HyDiffuse SC-conversion platform already tracked on this row. HYDIZYME is intended as a stand-alone adjuvant to promote drug dispersion/absorption for subcutaneous and intramuscular injections and local anesthetics, not itself a high-concentration antibody formulation. The approval followed a Phase-1-type trial in 243 healthy adult volunteers across 4 Korean sites (2024) and a filing submitted 2025-12-22 (already tracked: 'huonslab_hydiffuze_hydizyme-mfds-filing_2025-12-22'); this approval closes that filing roughly 12 months later. Drug-substance manufacturing will be handled by Panagene and drug-product fill/finish by Humedix; domestic launch is targeted for 1H 2027. Huons Lab states a Korean manufacturing-process patent has already been granted domestically and allowed in Japan, with EU/US/China/India applications still under examination. No company press release was located; reported consistently across multiple Korean trade outlets (Dailypharm, Dailymedi, SBS Biz, Bizwatch), so confidence is held at Secondary. This is Huons Lab's first commercial-stage regulatory clearance for either arm (standalone HYDIZYME or SC-conversion HyDiffuse) of its two-track hyaluronidase strategy -- a milestone for a company that has separately claimed its platform shares Halozyme's ENHANZE rHuPH20-equivalent sequence (per the already-tracked sequence-identity dispute).",
+        'summary_ko': "백필: 2026-12-17 발표되었으며, 이번 실행의 조사 기간 개시(한국시간 2026-12-18T09:13:51)보다 약 18시간 앞선 시점이다. 정규 Tier-1 한국어 히알루로니다제 스윕에서 확인되었고 이전에는 추적되지 않았다. 휴온스랩(휴온스글로벌 자회사)은 유전자재조합 인간 히알루로니다제 단독제품인 하이디자임주(HYDIZYME, HLB3-002)에 대해 식품의약품안전처 품목허가를 획득했다고 밝혔다 -- 이는 이 행에서 이미 추적 중인 고농도 SC 전환 플랫폼 '하이디퓨즈'와 짝을 이루는, 효소 단독·저농도 용도의 제품이다. 하이디자임주는 그 자체로 고농도 항체 제형이 아니라, 피하주사·근육주사 및 국소마취제 투여 시 약물의 조직 내 분산·흡수를 돕는 단독 보조제로 쓰일 예정이다. 이번 허가는 2024년 국내 4개 기관에서 건강한 성인 243명을 대상으로 진행한 Phase-1(1상) 수준 임상과, 2025-12-22 제출한 허가 신청(이미 추적 중: 'huonslab_hydiffuze_hydizyme-mfds-filing_2025-12-22')에 이어, 약 12개월 만에 해당 신청을 마무리짓는 허가다. 원료의약품 생산은 팬젠이, 완제의약품 제조는 휴메딕스가 담당하며, 국내 출시는 2027년 상반기를 목표로 한다. 휴온스랩은 국내에서 생산방법 특허를 이미 획득했고 일본에서도 등록 결정을 받았으며, 유럽·미국·중국·인도에서는 심사가 진행 중이라고 밝혔다. 회사 자체 보도자료는 확인되지 않았으며, 복수의 한국 매체(데일리팜, 데일리메디, SBS Biz, 비즈워치)가 일관되게 보도해 신뢰도는 2차 출처(Secondary)로 유지한다. 이는 휴온스랩의 투트랙 히알루로니다제 전략(단독 제품 하이디자임, SC 전환 플랫폼 하이디퓨즈) 중 상업 단계 규제 허가를 받은 첫 사례이며, 자사 플랫폼이 할로자임 ENHANZE와 동일한 rHuPH20 등가 서열이라고 주장해온(이미 추적 중인 서열 동일성 분쟁 참조) 회사에게 중요한 이정표다.",
+        'molecule': 'N/A (standalone enzyme product, not molecule-specific)',
+        'source_name': 'Dailypharm (corroborated by Dailymedi, SBS Biz, Bizwatch)',
+        'source_url': 'https://m.dailypharm.com/user/news/345864',
+        'date_found': '2026-12-21',
+        'relevance': 'Medium',
+        'confidence': 'Secondary',
+        'flagged': False,
+        'new_in_digest': True,
+    },
 ]
