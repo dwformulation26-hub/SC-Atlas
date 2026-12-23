@@ -1,0 +1,305 @@
+{
+  "run_date": "2026-12-23",
+  "window": {
+    "from": "2026-12-22T09:12:30+09:00",
+    "to": "2026-12-23T09:12:54+09:00",
+    "tz": "Asia/Seoul",
+    "extended": false,
+    "note": "Normal weekday run (Wednesday; previous run completed yesterday, Tuesday 2026-12-22T09:12:30+09:00). ~24h window, not extended -- no weekend/holiday gap."
+  },
+  "queries_run": [
+    {
+      "tier": 1,
+      "lang": "en",
+      "query": "Halozyme ENHANZE Hypercon subcutaneous December 2026"
+    },
+    {
+      "tier": 1,
+      "lang": "en",
+      "query": "Alteogen ALT-B4 Hybrozyme license December 2026"
+    },
+    {
+      "tier": 1,
+      "lang": "en",
+      "query": "Xeris XeriJect OR Lindy Microglassification OR Nanoform OR InventageLab OR Prestige IDC224 subcutaneous December 2026"
+    },
+    {
+      "tier": 1,
+      "lang": "ko",
+      "query": "할로자임 인핸즈 하이퍼콘 고농도"
+    },
+    {
+      "tier": 1,
+      "lang": "ko",
+      "query": "알테오젠 ALT-B4 기술수출"
+    },
+    {
+      "tier": 1,
+      "lang": "ko",
+      "query": "삼성바이오에피스 셀트리온 SC 제형 고농도"
+    },
+    {
+      "tier": 2,
+      "lang": "en",
+      "query": "\"high concentration subcutaneous injection\" technology December 2026"
+    },
+    {
+      "tier": 2,
+      "lang": "en",
+      "query": "\"ultra-concentrated antibody formulation\" 2026"
+    },
+    {
+      "tier": 2,
+      "lang": "en",
+      "query": "\"high concentration injection\" technology deal December 2026"
+    },
+    {
+      "tier": 2,
+      "lang": "en",
+      "query": "\"high concentration suspension injection technology\""
+    },
+    {
+      "tier": 2,
+      "lang": "en",
+      "query": "subcutaneous biologics delivery platform deal December 2026"
+    },
+    {
+      "tier": 2,
+      "lang": "ko",
+      "query": "고농도 주사 기술 고농축 현탁 주사 기술 2026"
+    },
+    {
+      "tier": 3,
+      "lang": "en",
+      "query": "Dupixent dupilumab subcutaneous high concentration December 2026"
+    },
+    {
+      "tier": 3,
+      "lang": "ko",
+      "query": "듀피젠트 피하주사 고농도"
+    },
+    {
+      "tier": 4,
+      "lang": "ko",
+      "query": "알테오젠 셀트리온 삼성바이오에피스 삼성바이오로직스 기술이전 공시 12월"
+    },
+    {
+      "tier": 4,
+      "lang": "ko",
+      "query": "식약처 고농도 피하주사 허가 2026년 12월 / 특허청 히알루로니다제 고농도 제형 2026"
+    },
+    {
+      "tier": 4,
+      "lang": "ko",
+      "query": "국산 고농도 항체 제형 기술수출 12월 2026"
+    },
+    {
+      "tier": 5,
+      "lang": "en",
+      "query": "CHMP meeting highlights December 2026 (fetched EMA 7-10 Dec 2026 highlights page directly)"
+    },
+    {
+      "tier": 5,
+      "lang": "ja",
+      "query": "MHLW PMDA 新薬 一斉承認 2026年12月"
+    },
+    {
+      "tier": 5,
+      "lang": "en",
+      "query": "FDA.gov 2026 Biological Approvals / Novel Drug Approvals December"
+    },
+    {
+      "tier": 5,
+      "lang": "ko",
+      "query": "식약처 의약품 허가 목록 2026년 12월"
+    },
+    {
+      "tier": 5,
+      "lang": "zh",
+      "query": "NMPA 药品批准 2026年12月 皮下注射"
+    },
+    {
+      "tier": 1,
+      "lang": "en",
+      "query": "Lindy Biosciences Microglassification news December 2026 (targeted, company not covered by Tier1 q3 results)"
+    },
+    {
+      "tier": 1,
+      "lang": "ko",
+      "query": "프레스티지바이오파마 IDC224 2026년 12월 (targeted)"
+    },
+    {
+      "tier": 1,
+      "lang": "ko",
+      "query": "아미코젠 히알루로니다제 2026년 12월 / 종근당 PH20 2026년 12월 (targeted)"
+    },
+    {
+      "tier": 5,
+      "lang": "en",
+      "query": "Halozyme ENHANZE partnered-products page re-check for an 11th marketed molecule (per platform-product-base.md maintenance instruction)"
+    },
+    {
+      "tier": 5,
+      "lang": "en",
+      "query": "FDA approves subcutaneous high concentration biologic December 2026"
+    }
+  ],
+  "candidates": [
+    {
+      "raw_title": "Halozyme announces global collaboration and license agreement with AbbVie to develop subcutaneous formulations using ENHANZE",
+      "published": "2026-12-07",
+      "lang": "en",
+      "gate_a": "pass",
+      "gate_b": "pass",
+      "gate_c": "primary",
+      "gate_d": "new",
+      "gate_e": "ENHANZE licensing activity directly answers who controls large-volume SC delivery capacity; AbbVie adoption is a competitive signal for Halozyme's installed base vs. ALT-B4.",
+      "date_source": "url",
+      "dedupe": "dup_deal_id",
+      "verdict": "reject",
+      "reject_reason": "Already tracked: deal_id 'halozyme_abbvie_enhanze-immunology-multitarget_2026-12-07' (added in the 2026-12-09/10 run). Resurfaced by this run's Tier1/Tier2 ENHANZE sweep; confirmed existing row, no new information.",
+      "event_key": "halozyme_abbvie_enhanze-immunology-multitarget_2026-12-07",
+      "canonical": true,
+      "corroborating_urls": [
+        "https://www.pharmexec.com/view/halozyme-enters-global-license-collaboration-agreement-abbvie-enhanze",
+        "https://www.biopharminternational.com/view/halozyme-licenses-enhanze-subcutaneous-tech-abbvie-immunology",
+        "https://www.fiercebiotech.com/biotech/abbvie-turns-halozyme-enhanze-big-pharmas-immunology-pipeline"
+      ]
+    },
+    {
+      "raw_title": "Nanoform 414 mg/mL trastuzumab suspension: 18-month room-temperature stability data (BioPharm International interview)",
+      "published": "2026-10-30",
+      "lang": "en",
+      "gate_a": "pass",
+      "gate_b": "pass",
+      "gate_c": "secondary",
+      "gate_d": "new",
+      "gate_e": "Direct evidence point on Nanoforming's ultra-high-concentration SC suspension stability, benchmarked explicitly against the ENHANZE-enabled Herceptin Hylecta.",
+      "date_source": "url",
+      "dedupe": "dup_deal_id",
+      "verdict": "reject",
+      "reject_reason": "Already tracked: deal_id 'nanoform_aaps-pharmsci360_18month-stability_2026-10-30'. Resurfaced by Tier2 \"ultra-concentrated antibody formulation\" sweep; confirmed existing row.",
+      "event_key": "nanoform_aaps-pharmsci360_18month-stability_2026-10-30",
+      "canonical": true,
+      "corroborating_urls": [
+        "https://www.biopharminternational.com/view/18-month-room-temperature-data-support-hyaluronidase-free-antibody-suspensions-says-nanoform-s-chris-worrall"
+      ]
+    },
+    {
+      "raw_title": "Celltrion Herzuma SC (CT-P6 SC) receives positive EU CHMP opinion, completing IV+SC lineup",
+      "published": "2026-12-14",
+      "lang": "ko",
+      "gate_a": "pass",
+      "gate_b": "pass",
+      "gate_c": "secondary",
+      "gate_d": "new",
+      "gate_e": "First-to-market SC trastuzumab biosimilar progress on the already-tracked celltrion_herzuma_sc row.",
+      "date_source": "url",
+      "dedupe": "dup_deal_id",
+      "verdict": "reject",
+      "reject_reason": "Already backfilled in the 2026-12-18 run (commit a67c490, 'Backfill Celltrion Herzuma SC EU CHMP positive opinion (2026-12-14)'). Resurfaced by Tier1 KO sweep; confirmed existing row.",
+      "event_key": "celltrion_herzuma-sc_chmp-positive-opinion_2026-12-14",
+      "canonical": true,
+      "corroborating_urls": [
+        "https://news.bizwatch.co.kr/article/healthcare/2026/12/14/0002"
+      ]
+    },
+    {
+      "raw_title": "Huons Lab HYDIZYME (하이디자임주) recombinant human hyaluronidase receives MFDS marketing approval",
+      "published": "2026-12-17",
+      "lang": "ko",
+      "gate_a": "pass",
+      "gate_b": "pass",
+      "gate_c": "secondary",
+      "gate_d": "new",
+      "gate_e": "Standalone enzyme-product approval for the already-tracked HyDiffuse platform's developer, a sixth hyaluronidase-based SC-enabling competitor.",
+      "date_source": "url",
+      "dedupe": "dup_deal_id",
+      "verdict": "reject",
+      "reject_reason": "Already backfilled in the 2026-12-21 run (commit 6cef809, 'Backfill Huons Lab HYDIZYME MFDS approval (2026-12-17)'). Resurfaced by Tier4 식약처 sweep; confirmed existing row.",
+      "event_key": "huonslab_hydizyme_mfds-approval_2026-12-17",
+      "canonical": true,
+      "corroborating_urls": [
+        "https://m.dailypharm.com/user/news/345864"
+      ]
+    },
+    {
+      "raw_title": "CHMP 7-10 December 2026 plenary: positive opinion on extension of indication for Keytruda (pembrolizumab)",
+      "published": "2026-12-10",
+      "lang": "en",
+      "gate_a": "reject",
+      "gate_b": "pass",
+      "gate_c": "primary",
+      "gate_d": "new",
+      "gate_e": "Fails Gate A: EMA's own highlights page lists this only as an indication extension (pending EC decision) for an existing presentation of Keytruda, with no mention of subcutaneous route, ALT-B4, or any formulation/device/concentration change.",
+      "date_source": "page",
+      "dedupe": "new",
+      "verdict": "reject",
+      "reject_reason": "Gate A reject: new-indication extension on an existing Keytruda presentation, no SC-delivery/concentration/device/formulation angle stated anywhere on the CHMP page or its linked variation record (standing ruling: 'Drug X approved/extended with no delivery-technology angle' is out of scope). Caught by Tier 5's regulatory-calendar sweep (direct EMA fetch), not by a name-search query -- a genuine Tier 5 catch, correctly screened out.",
+      "event_key": null,
+      "canonical": true,
+      "corroborating_urls": [
+        "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026"
+      ]
+    },
+    {
+      "raw_title": "Japan MHLW 2026-12-18 omnibus batch approval of indication/dosage additions for existing drugs, including Sanofi's Dupixent (dupilumab)",
+      "published": "2026-12-18",
+      "lang": "ja",
+      "gate_a": "reject",
+      "gate_b": "pass",
+      "gate_c": "secondary",
+      "gate_d": "new",
+      "gate_e": "Gate A reject candidate: this is Dupixent (the tracker's reference product), but the identifiable changes (bullous pemphigoid dosing regimen per DSU No.345 2026-05-07, and an asthma dosing-wording clarification per DSU No.342 2026-01-27, consolidated into the Dec 18 batch and reflected in a December 2026 label revision) are indication/dosing additions to the existing 300 mg syringe/pen (150 mg/mL) presentation -- no SC delivery, concentration, device, or formulation change is stated anywhere in the available sourcing.",
+      "date_source": "page",
+      "dedupe": "new",
+      "verdict": "reject",
+      "reject_reason": "Gate A reject, standing ruling: 'Drug X approved as an SC injection with no delivery-technology angle' applies equally to an indication/dosage label update on an unchanged SC presentation. Could not find a December-specific MHLW source item describing the exact approved content (members-only jiho.jp article; PMDA label-revision-history PDF not machine-readable); the closest confirmed changes found (bullous pemphigoid regimen, asthma dosing wording) are indication/dosing only. Flagging this explicitly because it is exactly the kind of omnibus-batch/molecule-name Tier-5 catch the incident log (Kiject, 2026-09-16) was added to find -- correctly surfaced by the Tier 5 MHLW sweep (query 19), a name-search query would very likely have missed it (Dupixent-specific Tier 3 query 13 did not surface this item), and it was correctly screened out on substance rather than missed entirely.",
+      "event_key": null,
+      "canonical": true,
+      "corroborating_urls": [
+        "https://nk.jiho.jp/article/307709",
+        "https://www.data-index.co.jp/medsearch/ethicaldrugs/searchresult/detail/?trk_toroku_code=4490405G1024"
+      ]
+    },
+    {
+      "raw_title": "NMPA approves supplemental dosing regimen (3 mg once-every-two-weeks) for Innogen's Efsubaglutide Alfa Injection (Diabegon), type 2 diabetes",
+      "published": "2026-12-10",
+      "lang": "zh",
+      "gate_a": "reject",
+      "gate_b": "pass",
+      "gate_c": "secondary",
+      "gate_d": "new",
+      "gate_e": "Cannot be connected to the tracker's question: Efsubaglutide Alfa is a GLP-1 analog, not a tracked SC delivery/concentration platform or a molecule on the Tier 5 list, and the change is a dosing-interval addition, not a concentration/device/formulation change.",
+      "date_source": "url",
+      "dedupe": "new",
+      "verdict": "reject",
+      "reject_reason": "Gate A reject: untracked molecule/platform, no high-concentration or large-volume SC delivery-technology angle; routine dosing-interval supplemental approval.",
+      "event_key": null,
+      "canonical": true,
+      "corroborating_urls": [
+        "https://m.gelonghui.com/p/3448109"
+      ]
+    },
+    {
+      "raw_title": "Halozyme ENHANZE partnered-products page re-check (platform-product-base.md maintenance check)",
+      "published": null,
+      "lang": "en",
+      "gate_a": "n/a",
+      "gate_b": "n/a",
+      "gate_c": "primary",
+      "gate_d": "new",
+      "gate_e": "Maintenance check for an 11th ENHANZE installed-base product per Step 1.5.2/platform-product-base.md practice.",
+      "date_source": "page",
+      "dedupe": "new",
+      "verdict": "context",
+      "reject_reason": "Not a new event: page still lists exactly 10 marketed molecule families, same as the 2026-09-22 backfill baseline. No 11th product has appeared; no tracker change needed.",
+      "event_key": null,
+      "canonical": true,
+      "corroborating_urls": [
+        "https://halozyme.com/drug-delivery-technologies/enhanze/partners.php"
+      ]
+    }
+  ],
+  "findings": []
+}
