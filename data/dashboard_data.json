@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T00:14:25+00:00",
+  "generated_at": "2026-12-25T00:16:21+00:00",
   "generated_from": {
     "technologies": "technologies_db.py",
     "deals": "deals_db.py"
@@ -71,7 +71,7 @@
     "tracked": 39,
     "comparable": 18,
     "commercial": 9,
-    "deals_tracked": 139,
+    "deals_tracked": 140,
     "flagged_deals": 15
   },
   "internal_targets": [
@@ -1693,6 +1693,22 @@
       "last_reviewed": "2026-09-16",
       "deals": [
         {
+          "deal_id": "alteogen_msd_keytruda-qlex-fda-sbla-endometrial_2026-12-03",
+          "partner": "Merck (MSD) / FDA",
+          "deal_type": "Regulatory filing acceptance",
+          "date": "2026-12-03",
+          "date_sort_key": 20261203,
+          "summary": "BACKFILL: event published 2026-12-03, three weeks before this run's ~24h search window (2026-12-24T09:12 KST to 2026-12-25T09:08 KST); surfaced during the Tier-5 EMA regulatory-calendar sweep, while cross-checking the EU CHMP's 2026-12-10 Keytruda dMMR-endometrial-cancer indication opinion (EMEA/H/C/003820, VR-0000336194) against this run's window -- not previously tracked. On 2026-12-03 the FDA accepted two parallel supplemental Biologics License Applications (sBLAs) from Merck: one for IV KEYTRUDA (pembrolizumab) and one for KEYTRUDA QLEX (pembrolizumab and berahyaluronidase alfa-pmph -- Alteogen's ALT-B4-enabled subcutaneous formulation), each sought as monotherapy for mismatch-repair-deficient (dMMR) advanced or recurrent endometrial cancer in adults with no prior systemic chemotherapy, or whose disease recurred after adjuvant therapy. Both applications rest on the Phase 3 KEYNOTE-C93 trial (pembrolizumab monotherapy vs. carboplatin+paclitaxel: HR 0.57, a 43% reduction in risk of progression/death, p=0.0002; median PFS 38.2 vs. 8.4 months), presented at ESMO 2026 and published in The Lancet. FDA set a PDUFA target action date of 2027-07-18; the applications are also under review in Australia, Brazil, Canada, Israel, Singapore and Switzerland via Project Orbis. Source: Merck's own Business Wire release (primary), dated/encoded 2026-12-03 in the URL. This is the clearest confirmation yet that Merck files the ALT-B4-enabled Keytruda Qlex presentation in lockstep with the IV original for new indications -- the same pattern already tracked for Korea, Japan, EU and China SC approvals of prior indications -- and adds a new disclosed indication-in-review to the ALT-B4-enabled Keytruda SC installed base tracked under this platform. No new concentration/volume figure disclosed. CAVEAT: the same-week EU CHMP opinion for this indication (2026-12-10) was checked directly on EMA's own variation page, which does not state a pharmaceutical form/presentation for that opinion; the prior run's 2026-12-18 audit log rejected it as IV-only. Given this US filing's explicit parallel SC sBLA, that EU IV-only call is no longer certain, but it remains unconfirmed one way or the other from a primary EU document, so it is left unlogged rather than guessed at -- flagged here for a future run to revisit once the European Commission decision and updated SmPC are published.",
+          "molecule": "Pembrolizumab (Keytruda) + pembrolizumab/berahyaluronidase alfa-pmph (Keytruda Qlex, ALT-B4-enabled SC) -- parallel sBLAs",
+          "source_name": "Business Wire (Merck, primary)",
+          "source_url": "https://www.businesswire.com/news/home/20261203239961/en/U.S.-FDA-Accepts-Merck%E2%80%99s-sBLAs-for-Review-for-KEYTRUDA%C2%AE-pembrolizumab-and-KEYTRUDA-QLEX%E2%84%A2-pembrolizumab-and-berahyaluronidase-alfa-pmph-Each-as-Monotherapy-for-Certain-Patients-With-dMMR-Advanced-or-Recurrent-Endometrial-Cancer/",
+          "relevance": "Medium",
+          "confidence": "Primary",
+          "flagged": false,
+          "new_in_digest": false,
+          "summary_ko": "백필: 2026-12-03 발표되었으며, 이번 실행의 약 24시간 조사 기간(한국시간 2026-12-24T09:12 ~ 2026-12-25T09:08)보다 3주 앞선 시점이다. 이번 실행의 조사 기간 범위에 비추어 EU CHMP의 2026-12-10 키트루다 dMMR 자궁내막암 적응증 긍정 의견(EMEA/H/C/003820, VR-0000336194)을 교차 확인하던 Tier-5 EMA 규제 캘린더 스윕 중 발견되었으며, 이전에는 추적되지 않았다. 2026-12-03 FDA는 머크(MSD)가 제출한 두 건의 병렬 보충 생물의약품 허가신청(sBLA)을 접수했다: 하나는 정맥주사(IV) KEYTRUDA(펨브롤리주맙)용이고, 다른 하나는 KEYTRUDA QLEX(펨브롤리주맙 + berahyaluronidase alfa-pmph -- 알테오젠의 ALT-B4 기반 피하주사 제형)용이며, 각각 이전에 전신화학요법을 받지 않았거나 보조요법 후 재발한 성인의 불일치복구결함(dMMR) 진행성 또는 재발성 자궁내막암에 대한 단독요법으로 신청되었다. 두 신청 모두 ESMO 2026에서 발표되고 The Lancet에 게재된 3상 KEYNOTE-C93 임상시험(펨브롤리주맙 단독요법 vs. 카보플라틴+파클리탁셀: HR 0.57, 질병 진행 또는 사망 위험 43% 감소, p=0.0002; 무진행생존기간 중앙값 38.2개월 vs. 8.4개월)에 근거한다. FDA는 처방의약품신청자수수료법(PDUFA) 목표 심사 완료일을 2027-07-18로 설정했으며, 호주·브라질·캐나다·이스라엘·싱가포르·스위스에서도 Project Orbis를 통해 함께 심사 중이다. 출처: 머크 자체 Business Wire 보도자료(1차 출처)이며, URL에 2026-12-03 날짜가 인코딩되어 있다. 이는 머크가 신규 적응증에 대해 ALT-B4 기반 Keytruda Qlex 제형을 IV 오리지널과 동시에 신청해온 패턴 -- 이미 추적 중인 한국·일본·EU·중국의 기존 적응증 SC 허가와 동일한 패턴 -- 을 가장 명확하게 보여주는 사례이며, 이 플랫폼에서 이미 추적 중인 ALT-B4 기반 Keytruda SC 설치 기반에 심사 중인 신규 적응증을 추가한다. 새로운 농도·용량 수치는 공개되지 않았다. 유의 사항: 같은 주에 나온 동일 적응증에 대한 EU CHMP 의견(2026-12-10)은 EMA 자체 변경 페이지를 직접 확인한 결과 해당 의견의 제약적 제형·제제를 명시하지 않았다; 직전 실행의 2026-12-18 감사 로그는 이를 IV 전용으로 보고 기각했다. 이번 미국 신청이 SC sBLA를 명시적으로 병행 제출했다는 점에서 그 IV 전용 판단은 더 이상 확실하지 않으나, 1차 EU 문서로 양방향 모두 확인되지 않아 추측으로 등재하지 않고 이 항목에 유의 사항으로만 표시하며 -- 유럽연합집행위원회(EC) 결정과 갱신된 SmPC가 공개되면 향후 실행에서 재검토하도록 플래그를 남긴다."
+        },
+        {
           "deal_id": "alteogen_sanofi_dupixent-sc-phase3-extensa_2026-11-05",
           "partner": "Sanofi (sponsor); Regeneron Pharmaceuticals (collaborator) -- Dupixent (dupilumab), this tracker's reference-product benchmark",
           "deal_type": "Clinical trial (Phase 3 initiation)",
@@ -3268,6 +3284,24 @@
       "technology_name": "Herzuma SC (proprietary hyaluronidase SC platform, CT-P6 SC)"
     },
     {
+      "deal_id": "alteogen_msd_keytruda-qlex-fda-sbla-endometrial_2026-12-03",
+      "partner": "Merck (MSD) / FDA",
+      "deal_type": "Regulatory filing acceptance",
+      "date": "2026-12-03",
+      "date_sort_key": 20261203,
+      "summary": "BACKFILL: event published 2026-12-03, three weeks before this run's ~24h search window (2026-12-24T09:12 KST to 2026-12-25T09:08 KST); surfaced during the Tier-5 EMA regulatory-calendar sweep, while cross-checking the EU CHMP's 2026-12-10 Keytruda dMMR-endometrial-cancer indication opinion (EMEA/H/C/003820, VR-0000336194) against this run's window -- not previously tracked. On 2026-12-03 the FDA accepted two parallel supplemental Biologics License Applications (sBLAs) from Merck: one for IV KEYTRUDA (pembrolizumab) and one for KEYTRUDA QLEX (pembrolizumab and berahyaluronidase alfa-pmph -- Alteogen's ALT-B4-enabled subcutaneous formulation), each sought as monotherapy for mismatch-repair-deficient (dMMR) advanced or recurrent endometrial cancer in adults with no prior systemic chemotherapy, or whose disease recurred after adjuvant therapy. Both applications rest on the Phase 3 KEYNOTE-C93 trial (pembrolizumab monotherapy vs. carboplatin+paclitaxel: HR 0.57, a 43% reduction in risk of progression/death, p=0.0002; median PFS 38.2 vs. 8.4 months), presented at ESMO 2026 and published in The Lancet. FDA set a PDUFA target action date of 2027-07-18; the applications are also under review in Australia, Brazil, Canada, Israel, Singapore and Switzerland via Project Orbis. Source: Merck's own Business Wire release (primary), dated/encoded 2026-12-03 in the URL. This is the clearest confirmation yet that Merck files the ALT-B4-enabled Keytruda Qlex presentation in lockstep with the IV original for new indications -- the same pattern already tracked for Korea, Japan, EU and China SC approvals of prior indications -- and adds a new disclosed indication-in-review to the ALT-B4-enabled Keytruda SC installed base tracked under this platform. No new concentration/volume figure disclosed. CAVEAT: the same-week EU CHMP opinion for this indication (2026-12-10) was checked directly on EMA's own variation page, which does not state a pharmaceutical form/presentation for that opinion; the prior run's 2026-12-18 audit log rejected it as IV-only. Given this US filing's explicit parallel SC sBLA, that EU IV-only call is no longer certain, but it remains unconfirmed one way or the other from a primary EU document, so it is left unlogged rather than guessed at -- flagged here for a future run to revisit once the European Commission decision and updated SmPC are published.",
+      "molecule": "Pembrolizumab (Keytruda) + pembrolizumab/berahyaluronidase alfa-pmph (Keytruda Qlex, ALT-B4-enabled SC) -- parallel sBLAs",
+      "source_name": "Business Wire (Merck, primary)",
+      "source_url": "https://www.businesswire.com/news/home/20261203239961/en/U.S.-FDA-Accepts-Merck%E2%80%99s-sBLAs-for-Review-for-KEYTRUDA%C2%AE-pembrolizumab-and-KEYTRUDA-QLEX%E2%84%A2-pembrolizumab-and-berahyaluronidase-alfa-pmph-Each-as-Monotherapy-for-Certain-Patients-With-dMMR-Advanced-or-Recurrent-Endometrial-Cancer/",
+      "relevance": "Medium",
+      "confidence": "Primary",
+      "flagged": false,
+      "new_in_digest": false,
+      "summary_ko": "백필: 2026-12-03 발표되었으며, 이번 실행의 약 24시간 조사 기간(한국시간 2026-12-24T09:12 ~ 2026-12-25T09:08)보다 3주 앞선 시점이다. 이번 실행의 조사 기간 범위에 비추어 EU CHMP의 2026-12-10 키트루다 dMMR 자궁내막암 적응증 긍정 의견(EMEA/H/C/003820, VR-0000336194)을 교차 확인하던 Tier-5 EMA 규제 캘린더 스윕 중 발견되었으며, 이전에는 추적되지 않았다. 2026-12-03 FDA는 머크(MSD)가 제출한 두 건의 병렬 보충 생물의약품 허가신청(sBLA)을 접수했다: 하나는 정맥주사(IV) KEYTRUDA(펨브롤리주맙)용이고, 다른 하나는 KEYTRUDA QLEX(펨브롤리주맙 + berahyaluronidase alfa-pmph -- 알테오젠의 ALT-B4 기반 피하주사 제형)용이며, 각각 이전에 전신화학요법을 받지 않았거나 보조요법 후 재발한 성인의 불일치복구결함(dMMR) 진행성 또는 재발성 자궁내막암에 대한 단독요법으로 신청되었다. 두 신청 모두 ESMO 2026에서 발표되고 The Lancet에 게재된 3상 KEYNOTE-C93 임상시험(펨브롤리주맙 단독요법 vs. 카보플라틴+파클리탁셀: HR 0.57, 질병 진행 또는 사망 위험 43% 감소, p=0.0002; 무진행생존기간 중앙값 38.2개월 vs. 8.4개월)에 근거한다. FDA는 처방의약품신청자수수료법(PDUFA) 목표 심사 완료일을 2027-07-18로 설정했으며, 호주·브라질·캐나다·이스라엘·싱가포르·스위스에서도 Project Orbis를 통해 함께 심사 중이다. 출처: 머크 자체 Business Wire 보도자료(1차 출처)이며, URL에 2026-12-03 날짜가 인코딩되어 있다. 이는 머크가 신규 적응증에 대해 ALT-B4 기반 Keytruda Qlex 제형을 IV 오리지널과 동시에 신청해온 패턴 -- 이미 추적 중인 한국·일본·EU·중국의 기존 적응증 SC 허가와 동일한 패턴 -- 을 가장 명확하게 보여주는 사례이며, 이 플랫폼에서 이미 추적 중인 ALT-B4 기반 Keytruda SC 설치 기반에 심사 중인 신규 적응증을 추가한다. 새로운 농도·용량 수치는 공개되지 않았다. 유의 사항: 같은 주에 나온 동일 적응증에 대한 EU CHMP 의견(2026-12-10)은 EMA 자체 변경 페이지를 직접 확인한 결과 해당 의견의 제약적 제형·제제를 명시하지 않았다; 직전 실행의 2026-12-18 감사 로그는 이를 IV 전용으로 보고 기각했다. 이번 미국 신청이 SC sBLA를 명시적으로 병행 제출했다는 점에서 그 IV 전용 판단은 더 이상 확실하지 않으나, 1차 EU 문서로 양방향 모두 확인되지 않아 추측으로 등재하지 않고 이 항목에 유의 사항으로만 표시하며 -- 유럽연합집행위원회(EC) 결정과 갱신된 SmPC가 공개되면 향후 실행에서 재검토하도록 플래그를 남긴다.",
+      "technology_id": "alt-b4_hybrozyme",
+      "technology_name": "ALT-B4 / Hybrozyme (berahyaluronidase alfa)"
+    },
+    {
       "deal_id": "halozyme_msd_germany-injunction-reversed_2026-11-19",
       "partner": "Merck (MSD) -- adversarial (litigation)",
       "deal_type": "IP/Patent litigation (preliminary injunction reversed on appeal)",
@@ -3446,24 +3480,6 @@
       "summary_ko": "백필: 이번 실행의 약 24시간 조사 기간(한국시간 2026-12-10T09:12 ~ 2026-12-11T09:08) 이전 사건이다. 이미 추적 중인 2026-09-18 CHMP 긍정 의견(alteogen_msd_keytruda-sc-eu-chmp-mibc_2026-09-18 참조, 당시 EC 최종 결정은 '2026년 4분기 예상'으로 미확인 상태였음)의 후속 결과를 확인하는 Tier-5 EMA 규제 캘린더 스윕 중 발견되었으며 이전에는 추적되지 않았다. 2026-10-21 유럽연합 집행위원회(EC)는 절제 가능한 근육침윤성 방광암(MIBC) 성인 환자의 수술 전후(선행 후 보조) 치료로 KEYTRUDA(펨브롤리주맙)와 Padcev(엔포투맙 베도틴-ejfv) 병용요법을 승인했으며, 이 승인은 KEYTRUDA SC(미국의 KEYTRUDA QLEX; 펨브롤리주맙 + berahyaluronidase alfa-pmph, ALT-B4 기반)를 명시적으로 포함하고, 대퇴부 또는 복부에 피하주사로 투여한다. 이는 기존에 추적 중인 CHMP 의견이 권고만 했던 사안에 대한 EU 전역 시판허가 자체이며, 해당 행이 지적했던 미결 사안을 해소한다. 새로운 농도·용량 수치는 공개되지 않았으며, 이미 추적 중인 피하 제형의 적응증 확대·규제 확정 사안으로 제형 과학 사안은 아니다.",
       "technology_id": "alt-b4_hybrozyme",
       "technology_name": "ALT-B4 / Hybrozyme (berahyaluronidase alfa)"
-    },
-    {
-      "deal_id": "accord_henlius_zercepac-sc_chmp-day180-agenda_2026-10-15",
-      "partner": "Accord Healthcare S.L.U. (EU marketing authorisation holder) / Shanghai Henlius Biotech (developer)",
-      "deal_type": "Regulatory filing (pending CHMP extension application)",
-      "date": "2026-10-15",
-      "date_sort_key": 20261015,
-      "summary": "FLAGGED -- pending, outcome unconfirmed. Found via this run's Tier-5 direct regulatory-calendar sweep of the EMA's own draft CHMP agenda for its 12-15 Oct 2026 meeting (EMA/CHMP/211366/2026), not via name-search or trade press -- no trade-press coverage of this item was found as of this scan. The agenda lists a Day 180 \"List of outstanding issues\" extension application (procedure EMA/X/0000321364) for Zercepac (Accord Healthcare's EU-marketed trastuzumab biosimilar, developed by Shanghai Henlius Biotech as HLX02) to add a new pharmaceutical form (solution for injection), a new strength (600 mg) and a new route of administration (subcutaneous use), with Action listed as 'For adoption.' This would make Zercepac SC the first biosimilar SC competitor to the ENHANZE-enabled originator Herceptin SC/Herceptin Hylecta (already tracked on the enhanze row). Logged as a new technology entry (henlius_hlx02_sc) rather than attached to the enhanze row, because no source confirms which hyaluronidase enables the SC route. CAVEAT: the agenda records what was scheduled for the meeting, not a confirmed CHMP opinion -- the meeting's adopted outcome and published highlights were not available as of this scan (2026-10-16), so whether the extension was granted, and the exact day within the 12-15 Oct window it was decided, are both unconfirmed. Logged as backfill (not fresh) and flagged because the decision date/outcome cannot be verified per the date-verification gate, not because the underlying document is anything other than a Primary EMA source.",
-      "molecule": "Trastuzumab biosimilar (HLX02/Zercepac), proposed subcutaneous formulation",
-      "source_name": "European Medicines Agency (CHMP draft meeting agenda, EMA/CHMP/211366/2026)",
-      "source_url": "https://www.ema.europa.eu/en/documents/agenda/agenda-chmp-meeting-12-15-october-2026_en.pdf",
-      "relevance": "Medium",
-      "confidence": "Primary",
-      "flagged": true,
-      "new_in_digest": false,
-      "summary_ko": "백필/확인 필요(FLAGGED) -- 보류 중이며 결과 미확인. 이번 실행의 Tier-5 직접 규제 캘린더 스윕에서 EMA 자체의 2026년 10월 12-15일 회의 초안 의제(EMA/CHMP/211366/2026)를 통해 발견했으며, 명칭 검색이나 업계지 보도를 통한 것이 아니다 -- 이번 조사 시점까지 이 항목에 대한 업계지 보도는 확인되지 않았다. 이 의제에는 Zercepac(Accord Healthcare가 EU에서 판매하는 트라스투주맙 바이오시밀러로, Henlius가 HLX02로 개발)에 대한 'Day 180 미해결 사항 목록' 확대 신청(절차번호 EMA/X/0000321364)이 기재되어 있으며, 새로운 제형(주사제), 새로운 함량(600 mg), 새로운 투여 경로(피하주사)를 추가하는 내용이고, Action(조치)은 'For adoption(채택 대상)'으로 기재되어 있다. 이것이 성립되면 Zercepac SC는 이미 enhanze 항목에서 추적 중인 ENHANZE 기반 오리지널 의약품 Herceptin SC/Herceptin Hylecta에 대한 최초의 바이오시밀러 SC 경쟁 제품이 된다. enhanze 행에 포함시키지 않고 신규 기술 항목(henlius_hlx02_sc)으로 기록한 이유는, 피하 경로를 가능하게 하는 히알루로니다제가 무엇인지 확인해주는 자료가 없기 때문이다. 유의 사항: 이 의제는 회의에서 다루기로 예정된 내용을 기록한 것일 뿐 확정된 CHMP 의견이 아니다 -- 회의의 채택된 결과와 공개된 요약은 이번 조사 시점(2026-10-16)까지 확인되지 않았으므로, 확대 신청이 승인되었는지, 그리고 10월 12-15일 중 정확히 어느 날 결정되었는지 모두 확인되지 않았다. 결정 날짜/결과를 날짜 확인 게이트에 따라 검증할 수 없기 때문에 신규(fresh)가 아닌 백필로 기록하고 확인 필요로 표시했으며, 근거 문서 자체가 EMA의 1차 자료라는 점과는 별개의 이유다.",
-      "technology_id": "henlius_hlx02_sc",
-      "technology_name": "HLX02-SC / Zercepac SC (trastuzumab biosimilar subcutaneous formulation)"
     }
   ]
 }
