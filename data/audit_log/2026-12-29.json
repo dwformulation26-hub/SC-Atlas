@@ -1,0 +1,409 @@
+{
+  "run_date": "2026-12-29",
+  "window": {
+    "from": "2026-12-28T09:13:11+09:00",
+    "to": "2026-12-29T09:10:51+09:00",
+    "tz": "Asia/Seoul",
+    "extended": false,
+    "note": "Normal weekday run (Tuesday). Previous run completed 2026-12-28T09:13:11+09:00 (Monday, extended ~72h post-weekend run). No gap since then, so the standard ~24h window applies -- not extended."
+  },
+  "queries_run": [
+    {
+      "tier": 1,
+      "lang": "en",
+      "query": "Halozyme ENHANZE Hypercon subcutaneous December 2026"
+    },
+    {
+      "tier": 1,
+      "lang": "en",
+      "query": "Alteogen ALT-B4 Hybrozyme license December 2026"
+    },
+    {
+      "tier": 1,
+      "lang": "en",
+      "query": "(Xeris XeriJect | Lindy Microglassification | Nanoform | Crystalomics | InventageLab | Prestige IDC224) subcutaneous December 2026"
+    },
+    {
+      "tier": 1,
+      "lang": "ko",
+      "query": "할로자임 인핸즈 하이퍼콘 고농도"
+    },
+    {
+      "tier": 1,
+      "lang": "ko",
+      "query": "알테오젠 ALT-B4 기술수출"
+    },
+    {
+      "tier": 1,
+      "lang": "ko",
+      "query": "삼성바이오에피스 셀트리온 SC 제형 고농도"
+    },
+    {
+      "tier": 2,
+      "lang": "en",
+      "query": "\"high concentration subcutaneous injection\" December 2026"
+    },
+    {
+      "tier": 2,
+      "lang": "en",
+      "query": "\"ultra-concentrated antibody formulation\""
+    },
+    {
+      "tier": 2,
+      "lang": "en",
+      "query": "\"high concentration injection\" biologics December 2026"
+    },
+    {
+      "tier": 2,
+      "lang": "en",
+      "query": "\"high concentration suspension injection technology\""
+    },
+    {
+      "tier": 2,
+      "lang": "en",
+      "query": "subcutaneous biologics delivery platform deal December 2026"
+    },
+    {
+      "tier": 2,
+      "lang": "ko",
+      "query": "고농도 주사 기술 고농축 현탁 주사 기술"
+    },
+    {
+      "tier": 3,
+      "lang": "en",
+      "query": "Dupixent dupilumab subcutaneous high concentration December 2026"
+    },
+    {
+      "tier": 3,
+      "lang": "ko",
+      "query": "듀피젠트 피하주사 고농도"
+    },
+    {
+      "tier": 3,
+      "lang": "en",
+      "query": "FDA.gov / ClinicalTrials.gov registry check for tracked technologies (targeted follow-up, see candidates)"
+    },
+    {
+      "tier": 4,
+      "lang": "ko",
+      "query": "알테오젠 셀트리온 삼성바이오에피스 삼성바이오로직스 기술이전 공시 12월"
+    },
+    {
+      "tier": 4,
+      "lang": "ko",
+      "query": "식약처 고농도 피하주사 허가 2026년 12월 / 특허청 히알루로니다제 고농도 제형"
+    },
+    {
+      "tier": 4,
+      "lang": "ko",
+      "query": "국산 고농도 항체 제형 기술수출"
+    },
+    {
+      "tier": 5,
+      "lang": "en",
+      "query": "CHMP meeting highlights December 2026 (Tier 5 molecule-list scan)"
+    },
+    {
+      "tier": 5,
+      "lang": "ja",
+      "query": "MHLW PMDA 新薬 一斉承認 2026年12月 (Tier 5 molecule-list scan)"
+    },
+    {
+      "tier": 5,
+      "lang": "en",
+      "query": "FDA Novel Drug Approvals 2026 list December (Tier 5 molecule-list scan) + targeted Darzalex Faspro/Rybrevant SC/Tecentriq Hybreza/Vyvgart Hytrulo check"
+    },
+    {
+      "tier": 5,
+      "lang": "ko",
+      "query": "식약처 의약품 허가 목록 2026년 12월 (Tier 5 molecule-list scan)"
+    },
+    {
+      "tier": 5,
+      "lang": "zh",
+      "query": "NMPA 药品批准 2026年12月 (Tier 5 molecule-list scan)"
+    },
+    {
+      "tier": 0,
+      "lang": "ko",
+      "query": "할로자임 알테오젠 셀트리온 피하주사 12월 29일 (same-day targeted check)"
+    },
+    {
+      "tier": 0,
+      "lang": "ko",
+      "query": "알테오젠 아일리아 바이오시밀러 고용량 PCT 특허 12월 (verify scope of Dec 24 Eylea HD filing)"
+    }
+  ],
+  "candidates": [
+    {
+      "raw_title": "Halozyme and AbbVie announce global collaboration and license agreement using ENHANZE technology",
+      "published": "2026-12-07",
+      "lang": "en",
+      "gate_a": "pass",
+      "gate_b": "pass",
+      "gate_c": "primary",
+      "gate_d": "new",
+      "gate_e": "n/a (duplicate)",
+      "date_source": "url",
+      "dedupe": "dup_deal_id",
+      "verdict": "reject",
+      "reject_reason": "Already logged as deal_id 'halozyme_abbvie_enhanze-immunology-multitarget_2026-12-07' in a prior run (2026-12-07 commit). Re-checked today for a financial-terms update (upfront/milestone amounts); PharmExec, BioPharm International, Fierce Biotech and BioWorld coverage all confirm terms remain undisclosed as of this run -- no update to log.",
+      "event_key": "halozyme_abbvie_enhanze-immunology-multitarget_2026-12-07",
+      "canonical": false,
+      "corroborating_urls": [
+        "https://www.pharmexec.com/view/halozyme-enters-global-license-collaboration-agreement-abbvie-enhanze",
+        "https://www.biopharminternational.com/view/halozyme-licenses-enhanze-subcutaneous-tech-abbvie-immunology"
+      ]
+    },
+    {
+      "raw_title": "Alteogen files international (PCT) patent for new high-dose Eylea HD biosimilar formulation technology (ALT-L9F)",
+      "published": "2026-12-24",
+      "lang": "ko",
+      "gate_a": "reject",
+      "gate_b": "n/a",
+      "gate_c": "primary",
+      "gate_d": "n/a",
+      "gate_e": "Fails -- Eylea HD (aflibercept) is administered intravitreally, not subcutaneously; no SC/high-concentration-SC delivery angle.",
+      "date_source": "url",
+      "dedupe": "new",
+      "verdict": "reject",
+      "reject_reason": "Gate A scope reject -- same ruling applied in the 2026-12-28 run to this identical story. Eylea HD is an intravitreal ophthalmology product; the 'high-concentration'/'formulation stability' language in the coverage concerns aflibercept excipient/stability work, not SC delivery. Resurfaced today by Tier 4 query 17 and the targeted follow-up check; same verdict.",
+      "event_key": "alteogen_eylea-hd-alt-l9f_pct-filing_2026-12-24",
+      "canonical": true,
+      "corroborating_urls": [
+        "https://www.newsis.com/view/NISX20261224_0003922314",
+        "https://www.etoday.co.kr/news/view/2664910",
+        "https://mbiz.heraldcorp.com/article/10979214"
+      ]
+    },
+    {
+      "raw_title": "FDA approves prior-approval supplement to Darzalex Faspro label adding a statement on the effect of race on daratumumab pharmacokinetics (BLA 761145/S-040)",
+      "published": "2026-12-17",
+      "lang": "en",
+      "gate_a": "reject",
+      "gate_b": "n/a",
+      "gate_c": "primary",
+      "gate_d": "n/a",
+      "gate_e": "Fails -- a PK-by-race labeling statement is not a concentration, volume, device or formulation claim; no delivery-technology angle.",
+      "date_source": "url",
+      "dedupe": "new",
+      "verdict": "reject",
+      "reject_reason": "Gate A reject, applying the standing device/concentration-claim ruling by analogy: this is an ordinary PK-subgroup labeling supplement, not a claim about concentration, volume, device or formulation. Darzalex Faspro itself is already tracked on the ENHANZE installed-base row; this label change carries no new SC-technology fact.",
+      "event_key": "jnj_darzalex-faspro_race-pk-label-supplement_2026-12-17",
+      "canonical": true,
+      "corroborating_urls": [
+        "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761145Orig1s040ltr.pdf"
+      ]
+    },
+    {
+      "raw_title": "CHMP meeting highlights, 7-10 December 2026 -- 10 medicines recommended for approval (Ambelvist, Beqalzi, Lipfendra, mFlusiva, Pasatru, Secorzio, Tachymist, etc.)",
+      "published": "2026-12-10",
+      "lang": "en",
+      "gate_a": "reject",
+      "gate_b": "pass",
+      "gate_c": "primary",
+      "gate_d": "n/a",
+      "gate_e": "Scanned for all Tier 5 tracked molecules; none appear in this meeting's recommendations.",
+      "date_source": "page",
+      "dedupe": "new",
+      "verdict": "reject",
+      "reject_reason": "Tier 5 regulatory-calendar sweep (query 18). Scanned the 7-10 Dec 2026 CHMP recommended-medicines list (gadoquatrane/Ambelvist, sonrotoclax/Beqalzi, enlicitide/Lipfendra+Secorzio, mRNA flu vaccine/mFlusiva, garetosmab/Pasatru, etripamil/Tachymist) against the Tier 5 molecule list (pembrolizumab, nivolumab, atezolizumab, ocrelizumab, daratumumab, amivantamab, efgartigimod alfa, pertuzumab+trastuzumab, trastuzumab, rituximab, immune globulin 10%, dupilumab, lecanemab, isatuximab) -- no overlap. Confirms same no-finding result the 2026-12-28 run reached for this identical meeting.",
+      "event_key": "ema_chmp-meeting_2026-12-07-10",
+      "canonical": true,
+      "corroborating_urls": [
+        "https://euagenda.eu/news/955372"
+      ]
+    },
+    {
+      "raw_title": "Japan MHLW omnibus new-drug batch approval, 2026-12-24 (8 compounds/24 items including Lilly oral GLP-1 and Japan's first Prolia biosimilar)",
+      "published": "2026-12-24",
+      "lang": "ja",
+      "gate_a": "reject",
+      "gate_b": "pass",
+      "gate_c": "secondary",
+      "gate_d": "n/a",
+      "gate_e": "Scanned individual line items per the omnibus/batch ruling; none is a Tier 5 molecule or tracked-platform product.",
+      "date_source": "page",
+      "dedupe": "dup_event",
+      "verdict": "reject",
+      "reject_reason": "Same batch already checked and rejected in the 2026-12-28 run (query 19). Re-confirmed today: none of the 8 compounds/24 items (incl. Lilly's oral GLP-1 and the first Prolia/denosumab biosimilar) is on the Tier 5 molecule list or a tracked platform's product.",
+      "event_key": "mhlw_omnibus-batch_2026-12-24",
+      "canonical": true,
+      "corroborating_urls": [
+        "https://nk.jiho.jp/article/307877"
+      ]
+    },
+    {
+      "raw_title": "China NMPA December 2026 approvals: hydroxypyfenidone capsules (北京康蒂尼, 2026-12-16) and meropenem-vaborbactam injection (赛生药业, 2026-12-04)",
+      "published": "2026-12-16",
+      "lang": "zh",
+      "gate_a": "reject",
+      "gate_b": "n/a",
+      "gate_c": "primary",
+      "gate_d": "n/a",
+      "gate_e": "Fails -- both are unrelated small-molecule approvals (antifibrotic capsule; antibiotic injection) with no SC/concentration/delivery-technology angle.",
+      "date_source": "page",
+      "dedupe": "new",
+      "verdict": "reject",
+      "reject_reason": "Gate A scope reject. Hydroxypyfenidone capsules (chronic hepatitis B fibrosis, oral) and meropenem-vaborbactam (complicated UTI, standard IV antibiotic) carry no SC delivery, concentration or volume angle and are not on the Tier 5 molecule list.",
+      "event_key": "nmpa_december-2026-approvals",
+      "canonical": true,
+      "corroborating_urls": [
+        "https://www.pharnexcloud.com/zixun/bg_410160",
+        "https://www.pharnexcloud.com/zixun/bg_410157"
+      ]
+    },
+    {
+      "raw_title": "G2G Bio (지투지바이오) PODD 2026 presentation of InnoBioLAMP ultra-high-concentration antibody SC platform",
+      "published": "2026-10-14",
+      "lang": "ko",
+      "gate_a": "pass",
+      "gate_b": "pass",
+      "gate_c": "secondary",
+      "gate_d": "new",
+      "gate_e": "n/a (duplicate)",
+      "date_source": "url",
+      "dedupe": "dup_deal_id",
+      "verdict": "reject",
+      "reject_reason": "Already logged as deal_id 'g2gbio_innobiolamp_podd2026-announcement_2026-10-14'. Resurfaced by today's Tier 1/4 Korean queries as expected recall.",
+      "event_key": "g2gbio_innobiolamp_podd2026-announcement_2026-10-14",
+      "canonical": false,
+      "corroborating_urls": [
+        "https://dailypharm.com/user/news/343410"
+      ]
+    },
+    {
+      "raw_title": "G2G Bio / Celltrion MOU + MTA for ultra-high-concentration antibody SC formulation platform cooperation",
+      "published": "2026-07-30",
+      "lang": "ko",
+      "gate_a": "pass",
+      "gate_b": "pass",
+      "gate_c": "primary",
+      "gate_d": "new",
+      "gate_e": "n/a (duplicate)",
+      "date_source": "url",
+      "dedupe": "dup_deal_id",
+      "verdict": "reject",
+      "reject_reason": "Already logged as deal_id 'g2gbio_celltrion_mou_2026-07-30'. Resurfaced by today's Tier 4 query 17 ('국산 고농도 항체 제형 기술수출') as expected recall.",
+      "event_key": "g2gbio_celltrion_mou_2026-07-30",
+      "canonical": false,
+      "corroborating_urls": [
+        "https://dealsite.co.kr/articles/166017"
+      ]
+    },
+    {
+      "raw_title": "InventageLab BioFluidic concentration update (400/500 mg/mL achieved, 750 mg/mL target, rituximab SC suspension)",
+      "published": "2026-08",
+      "lang": "ko",
+      "gate_a": "pass",
+      "gate_b": "reject",
+      "gate_c": "secondary",
+      "gate_d": "n/a",
+      "gate_e": "n/a (duplicate detail)",
+      "date_source": "second_source",
+      "dedupe": "dup_event",
+      "verdict": "reject",
+      "reject_reason": "Same company/technology row and disclosure cycle already represented on the tracker (corroborating detail, not a new dated event). Resurfaced by today's Tier 2 Korean query 12. Same conclusion as the 2026-12-28 run reached for the same underlying figures.",
+      "event_key": "inventagelab_domestic-mta_2026-09-02",
+      "canonical": false,
+      "corroborating_urls": [
+        "https://dealsite.co.kr/articles/166308"
+      ]
+    },
+    {
+      "raw_title": "Huons Lab (휴온스랩) HYDIZYME (human hyaluronidase) MFDS approval",
+      "published": "2026-12-17",
+      "lang": "ko",
+      "gate_a": "pass",
+      "gate_b": "pass",
+      "gate_c": "primary",
+      "gate_d": "new",
+      "gate_e": "n/a (duplicate)",
+      "date_source": "url",
+      "dedupe": "dup_deal_id",
+      "verdict": "reject",
+      "reject_reason": "Already logged as deal_id 'huonslab_hydizyme_mfds-approval_2026-12-17' (source m.dailypharm.com/user/news/345864) in the 2026-12-17/18 run window. Resurfaced by this run's Tier 4/5 Korean-regulatory queries as expected recall.",
+      "event_key": "huonslab_hydizyme_mfds-approval_2026-12-17",
+      "canonical": false,
+      "corroborating_urls": [
+        "https://m.dailypharm.com/user/news/345864"
+      ]
+    },
+    {
+      "raw_title": "Huons Lab HyDiffuse ADC subcutaneous composition patent registration",
+      "published": "2026-08-31",
+      "lang": "ko",
+      "gate_a": "pass",
+      "gate_b": "pass",
+      "gate_c": "secondary",
+      "gate_d": "new",
+      "gate_e": "n/a (duplicate)",
+      "date_source": "second_source",
+      "dedupe": "dup_deal_id",
+      "verdict": "reject",
+      "reject_reason": "Already logged as deal_id 'huonslab_hydiffuze_adc-patent_2026-08-31'. Resurfaced by today's Tier 4 query 16 ('특허청 히알루로니다제 고농도 제형') as expected recall.",
+      "event_key": "huonslab_hydiffuze_adc-patent_2026-08-31",
+      "canonical": false,
+      "corroborating_urls": [
+        "https://dailymedi.com/news/news_view.php?wr_id=938792",
+        "https://www.dailypharm.com/user/news/340847"
+      ]
+    },
+    {
+      "raw_title": "J&J Rybrevant Faspro head and neck squamous cell carcinoma (HNSCC) accelerated approval (recirculated in a November 2026 recap)",
+      "published": "2026-11-05",
+      "lang": "en",
+      "gate_a": "pass",
+      "gate_b": "pass",
+      "gate_c": "primary",
+      "gate_d": "new",
+      "gate_e": "n/a (duplicate)",
+      "date_source": "url",
+      "dedupe": "dup_deal_id",
+      "verdict": "reject",
+      "reject_reason": "Already logged as deal_id 'halozyme_janssen_rybrevant-faspro_hnscc-approval_2026-11-05'. A MedCity News recap (published Nov 2026, resurfaced by this run's Tier 5 Darzalex/Rybrevant/Tecentriq/Vyvgart check) describes the same approval with an internally inconsistent description of Rybrevant Faspro's original indication -- noted but not actioned, since the underlying approval is already correctly logged with the primary J&J press release as source.",
+      "event_key": "halozyme_janssen_rybrevant-faspro_hnscc-approval_2026-11-05",
+      "canonical": false,
+      "corroborating_urls": [
+        "https://medcitynews.com/2026/11/johnson-johnson-rybrevant-faspro-fda-approval-bispecific-antibody-egfr-met-head-neck-cancer-oncology-jnj/"
+      ]
+    },
+    {
+      "raw_title": "AstraZeneca-Alteogen ALT-B4 subcutaneous oncology license, up to $1.35B (recirculated)",
+      "published": "2025-03-17",
+      "lang": "en",
+      "gate_a": "pass",
+      "gate_b": "pass",
+      "gate_c": "primary",
+      "gate_d": "new",
+      "gate_e": "n/a (duplicate)",
+      "date_source": "second_source",
+      "dedupe": "dup_deal_id",
+      "verdict": "reject",
+      "reject_reason": "Confirmed same deal already logged as deal_id 'alteogen_astrazeneca_2026' (2025-03-17 AstraZeneca press release). Resurfaced by today's Tier 1 Korean query 5 as expected recall of the cumulative-deal-count framing in recent Alteogen coverage.",
+      "event_key": "alteogen_astrazeneca_2026",
+      "canonical": false,
+      "corroborating_urls": [
+        "https://www.taiwannews.com.tw/en/news/6415576"
+      ]
+    },
+    {
+      "raw_title": "MFDS (식약처) December 2026 monthly approvals list",
+      "published": null,
+      "lang": "ko",
+      "gate_a": "pass",
+      "gate_b": "n/a",
+      "gate_c": "n/a",
+      "gate_d": "n/a",
+      "gate_e": "n/a (list not yet published)",
+      "date_source": "unconfirmed",
+      "dedupe": "new",
+      "verdict": "context",
+      "reject_reason": "Not a candidate rejection -- MFDS had not yet published its December 2026 monthly approvals roundup as of this run (2026-12-29); Korean trade press noted the November 2026 figures (111 items) are the most recent available, and December's roundup typically posts in late January. Logged as context so a future run knows to re-check rather than treat the absence as a search failure.",
+      "event_key": null,
+      "canonical": false,
+      "corroborating_urls": []
+    }
+  ],
+  "findings": []
+}
