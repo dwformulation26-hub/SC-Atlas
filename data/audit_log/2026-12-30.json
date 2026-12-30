@@ -1,0 +1,355 @@
+{
+  "run_date": "2026-12-30",
+  "window": {
+    "from": "2026-12-29T09:10:51+09:00",
+    "to": "2026-12-30T09:08:37+09:00",
+    "tz": "Asia/Seoul",
+    "extended": false,
+    "note": "Normal weekday run (Wednesday). Previous run completed 2026-12-29T09:10:51+09:00 (Tuesday, normal ~24h window). No gap since then, so the standard ~24h window applies -- not extended."
+  },
+  "queries_run": [
+    {
+      "tier": 1,
+      "lang": "en",
+      "query": "Halozyme ENHANZE Hypercon subcutaneous December 2026"
+    },
+    {
+      "tier": 1,
+      "lang": "en",
+      "query": "Alteogen ALT-B4 Hybrozyme license December 2026"
+    },
+    {
+      "tier": 1,
+      "lang": "en",
+      "query": "Xeris XeriJect / Lindy Microglassification / Nanoform / Crystalomics / InventageLab / Prestige IDC224 subcutaneous December 2026"
+    },
+    {
+      "tier": 1,
+      "lang": "ko",
+      "query": "할로자임 인핸즈 하이퍼콘 고농도"
+    },
+    {
+      "tier": 1,
+      "lang": "ko",
+      "query": "알테오젠 ALT-B4 기술수출 12월"
+    },
+    {
+      "tier": 1,
+      "lang": "ko",
+      "query": "삼성바이오에피스 셀트리온 SC 제형 고농도"
+    },
+    {
+      "tier": 2,
+      "lang": "en",
+      "query": "\"high concentration subcutaneous injection\" December 2026"
+    },
+    {
+      "tier": 2,
+      "lang": "en",
+      "query": "\"ultra-concentrated antibody formulation\" 2026"
+    },
+    {
+      "tier": 2,
+      "lang": "en",
+      "query": "\"high concentration injection\" biologics news this week"
+    },
+    {
+      "tier": 2,
+      "lang": "en",
+      "query": "\"high concentration suspension injection technology\" 2026"
+    },
+    {
+      "tier": 2,
+      "lang": "en",
+      "query": "subcutaneous biologics delivery platform deal December 2026"
+    },
+    {
+      "tier": 2,
+      "lang": "en",
+      "query": "hyaluronidase subcutaneous formulation deal 2026"
+    },
+    {
+      "tier": 2,
+      "lang": "ko",
+      "query": "고농도 주사 기술 12월 2026"
+    },
+    {
+      "tier": 3,
+      "lang": "en",
+      "query": "Dupixent dupilumab subcutaneous high concentration December 2026"
+    },
+    {
+      "tier": 3,
+      "lang": "ko",
+      "query": "듀피젠트 피하주사 고농도 12월"
+    },
+    {
+      "tier": 4,
+      "lang": "ko",
+      "query": "알테오젠 셀트리온 삼성바이오에피스 삼성바이오로직스 기술이전 공시 12월"
+    },
+    {
+      "tier": 4,
+      "lang": "ko",
+      "query": "식약처 고농도 피하주사 허가 12월 2026"
+    },
+    {
+      "tier": 4,
+      "lang": "ko",
+      "query": "특허청 히알루로니다제 고농도 제형 특허"
+    },
+    {
+      "tier": 4,
+      "lang": "ko",
+      "query": "국산 고농도 항체 제형 기술수출"
+    },
+    {
+      "tier": 5,
+      "lang": "en",
+      "query": "CHMP meeting highlights December 2026 (+ direct fetch of EMA Dec 7-10 2026 highlights page + Keytruda variation pages)"
+    },
+    {
+      "tier": 5,
+      "lang": "ja",
+      "query": "MHLW PMDA 新薬 一斉承認 2026年12月"
+    },
+    {
+      "tier": 5,
+      "lang": "en",
+      "query": "FDA novel drug approvals December 2026 biologics"
+    },
+    {
+      "tier": 5,
+      "lang": "ko",
+      "query": "식약처 의약품 허가 목록 12월 2026"
+    },
+    {
+      "tier": 5,
+      "lang": "zh",
+      "query": "NMPA 药品批准 2026年12月 生物制品"
+    },
+    {
+      "tier": 5,
+      "lang": "en",
+      "query": "follow-up verification: Alvotech/Celltrion/Novartis Dec 2026 FDA approvals; Keytruda CHMP Dec 10 variation detail (direct EMA page fetches)"
+    }
+  ],
+  "candidates": [
+    {
+      "raw_title": "Halozyme enters global license agreement with AbbVie for ENHANZE (immunology, multi-target)",
+      "published": "2026-12-07",
+      "lang": "en",
+      "gate_a": "pass",
+      "gate_b": "pass",
+      "gate_c": "primary",
+      "gate_d": "new",
+      "gate_e": "ENHANZE licensing breadth bears on who controls SC delivery rights across pharma, relevant to the ENHANZE vs ALT-B4 competitive map.",
+      "date_source": "url",
+      "dedupe": "dup_url",
+      "verdict": "reject",
+      "reject_reason": "Already tracked as deal_id 'halozyme_abbvie_enhanze-immunology-multitarget_2026-12-07'.",
+      "event_key": "halozyme_abbvie_enhanze_2026-12-07",
+      "canonical": true,
+      "corroborating_urls": []
+    },
+    {
+      "raw_title": "Alteogen option and license agreement with Novartis for Hybrozyme-enabled SC products",
+      "published": "2026-09-02",
+      "lang": "en",
+      "gate_a": "pass",
+      "gate_b": "pass",
+      "gate_c": "primary",
+      "gate_d": "new",
+      "gate_e": "Direct ALT-B4 platform licensing breadth.",
+      "date_source": "url",
+      "dedupe": "dup_event",
+      "verdict": "reject",
+      "reject_reason": "Already tracked as deal_id 'alteogen_novartis_2026-09'. Resurfaced via Tier-1/Tier-4 KO queries and a year-end review article; no new information.",
+      "event_key": "alteogen_novartis_2026-09",
+      "canonical": true,
+      "corroborating_urls": [
+        "https://news.bizwatch.co.kr/article/healthcare/2026/12/23/0040"
+      ]
+    },
+    {
+      "raw_title": "[2026 제약바이오 결산] K-바이오 기술수출 다변화 (BizWatch year-end review)",
+      "published": "2026-12-24",
+      "lang": "ko",
+      "gate_a": "pass",
+      "gate_b": "reject",
+      "gate_c": "secondary",
+      "gate_d": "new",
+      "gate_e": "n/a - rejected at Gate B",
+      "date_source": "page",
+      "dedupe": "new",
+      "verdict": "reject",
+      "reject_reason": "Gate B: year-end tally/recap article, not a discrete dated event. All four Alteogen deals it cites (Tesaro, Biogen, undisclosed pharma, Novartis) are already tracked individually.",
+      "event_key": "bizwatch_2026-yearend-review",
+      "canonical": false,
+      "corroborating_urls": []
+    },
+    {
+      "raw_title": "Alteogen files international (PCT) patent for high-concentration Eylea HD biosimilar formulation",
+      "published": "2026-12-24",
+      "lang": "ko",
+      "gate_a": "reject",
+      "gate_b": "pass",
+      "gate_c": "primary",
+      "gate_d": "new",
+      "gate_e": "n/a - rejected at Gate A",
+      "date_source": "url",
+      "dedupe": "new",
+      "verdict": "reject",
+      "reject_reason": "Gate A: this is a high-concentration formulation for aflibercept (Eylea), an intravitreal injection for wet AMD/DME -- not a subcutaneous antibody delivery technology. Confirmed via WebFetch of the article itself: no SC/subcutaneous route mentioned anywhere.",
+      "event_key": "alteogen_eylea-hd-biosimilar-formulation-pct_2026-12-24",
+      "canonical": true,
+      "corroborating_urls": [
+        "https://www.etoday.co.kr/news/view/2664910"
+      ]
+    },
+    {
+      "raw_title": "Nanoform Q&A: 414 mg/mL trastuzumab suspension, 18-month stability, Midas/Gerresheimer (BioPharm International)",
+      "published": "2026-12-14",
+      "lang": "en",
+      "gate_a": "pass",
+      "gate_b": "reject",
+      "gate_c": "secondary",
+      "gate_d": "new",
+      "gate_e": "n/a - rejected at Gate B as recap",
+      "date_source": "page",
+      "dedupe": "dup_event",
+      "verdict": "reject",
+      "reject_reason": "Gate B: confirmed via WebFetch this is a recap of the same 18-month room-temperature stability data, same 414 mg/mL trastuzumab figure, same injection-force figure, and same Midas Pharma/Gerresheimer collaboration already logged as deal_id 'nanoform_aaps-pharmsci360_18month-stability_2026-10-30'. No new figure or claim beyond what's already tracked.",
+      "event_key": "nanoform_nanotrastuzumab_18month-stability",
+      "canonical": false,
+      "corroborating_urls": []
+    },
+    {
+      "raw_title": "Vertex licenses Halozyme's Hypercon technology (up to 3 targets, $15M upfront)",
+      "published": "2026-04-07",
+      "lang": "en",
+      "gate_a": "pass",
+      "gate_b": "pass",
+      "gate_c": "primary",
+      "gate_d": "new",
+      "gate_e": "Hypercon platform licensing breadth.",
+      "date_source": "url",
+      "dedupe": "dup_url",
+      "verdict": "reject",
+      "reject_reason": "Already tracked as deal_id 'halozyme_vertex_2026-04'. Resurfaced via Tier-1 KO query.",
+      "event_key": "halozyme_vertex_2026-04",
+      "canonical": true,
+      "corroborating_urls": []
+    },
+    {
+      "raw_title": "Enable Injections exec predicts 2027 as year drugmakers rethink high-concentration chase",
+      "published": "2026-12-11",
+      "lang": "en",
+      "gate_a": "pass",
+      "gate_b": "reject",
+      "gate_c": "secondary",
+      "gate_d": "new",
+      "gate_e": "n/a - rejected at Gate B",
+      "date_source": "url",
+      "dedupe": "new",
+      "verdict": "reject",
+      "reject_reason": "Gate B: analyst/executive opinion and industry-trend commentary, not a discrete dated event (deal, filing, trial, publication).",
+      "event_key": "enable-injections_2027-outlook_2026-12-11",
+      "canonical": true,
+      "corroborating_urls": []
+    },
+    {
+      "raw_title": "CHMP 7-10 Dec 2026: Bevqolva (bevacizumab biosimilar) positive opinion; Gazyvaro (obinutuzumab) indication extension",
+      "published": "2026-12-10",
+      "lang": "en",
+      "gate_a": "reject",
+      "gate_b": "pass",
+      "gate_c": "primary",
+      "gate_d": "new",
+      "gate_e": "n/a - rejected at Gate A",
+      "date_source": "page",
+      "dedupe": "new",
+      "verdict": "reject",
+      "reject_reason": "Gate A: neither bevacizumab nor obinutuzumab is on the Tier 5 tracked-molecule list, and neither action concerns an SC/high-concentration delivery angle per the CHMP highlights page (fetched directly).",
+      "event_key": "chmp_dec2026_bevqolva-gazyvaro",
+      "canonical": true,
+      "corroborating_urls": []
+    },
+    {
+      "raw_title": "Japan MHLW/PMDA 24 Dec 2026 omnibus approval batch (8 components/24 items reviewed + 2/7 reported)",
+      "published": "2026-12-24",
+      "lang": "ja",
+      "gate_a": "reject",
+      "gate_b": "pass",
+      "gate_c": "secondary",
+      "gate_d": "new",
+      "gate_e": "n/a - rejected at Gate A",
+      "date_source": "url",
+      "dedupe": "new",
+      "verdict": "reject",
+      "reject_reason": "Gate A/Tier-5 molecule scan: batch reportedly includes an oral GLP-1 obesity drug and a denosumab (Pralia) biosimilar -- neither on the Tier 5 molecule list (platform-product-base.md) nor otherwise SC-delivery-technology relevant. Full line-item PMDA list behind partial access; no tracked-molecule name surfaced in available coverage.",
+      "event_key": "jp_mhlw_batch-approval_2026-12-24",
+      "canonical": true,
+      "corroborating_urls": []
+    },
+    {
+      "raw_title": "Alvotech: 3 FDA approvals in one day (AVT06/Eylea biosimilar, AVT05/golimumab biosimilar, AVT03/denosumab biosimilar)",
+      "published": "2026-12-04",
+      "lang": "en",
+      "gate_a": "reject",
+      "gate_b": "pass",
+      "gate_c": "primary",
+      "gate_d": "new",
+      "gate_e": "n/a - rejected at Gate A",
+      "date_source": "url",
+      "dedupe": "new",
+      "verdict": "reject",
+      "reject_reason": "Gate A: aflibercept, golimumab and denosumab are not on the Tier 5 tracked-molecule list and none of the three approvals carries an SC-high-concentration-formulation angle beyond standard biosimilar IV/SC parity already established for the originators.",
+      "event_key": "alvotech_fda-triple-approval_2026-12-04",
+      "canonical": true,
+      "corroborating_urls": []
+    },
+    {
+      "raw_title": "NMPA approves Dong-E E-Jiao/Huadong ranibizumab biosimilar (HJY28), Dec 17 2026",
+      "published": "2026-12-17",
+      "lang": "zh",
+      "gate_a": "reject",
+      "gate_b": "pass",
+      "gate_c": "secondary",
+      "gate_d": "new",
+      "gate_e": "n/a - rejected at Gate A",
+      "date_source": "url",
+      "dedupe": "new",
+      "verdict": "reject",
+      "reject_reason": "Gate A: ranibizumab is an intravitreal anti-VEGF fragment for AMD, not a tracked SC molecule or platform.",
+      "event_key": "nmpa_ranibizumab-biosimilar_2026-12-17",
+      "canonical": true,
+      "corroborating_urls": []
+    },
+    {
+      "raw_title": "EU CHMP positive opinion: Keytruda (pembrolizumab) adjuvant dMMR endometrial cancer, 10 Dec 2026",
+      "published": "2026-12-10",
+      "lang": "en",
+      "gate_a": "pass",
+      "gate_b": "pass",
+      "gate_c": "primary",
+      "gate_d": "correction",
+      "gate_e": "Bears on whether the ALT-B4-enabled Keytruda SC presentation gains this indication in the EU, same question already raised in the tracker.",
+      "date_source": "page",
+      "dedupe": "dup_event",
+      "verdict": "reject",
+      "reject_reason": "Sentinel merge-stage review (not the research fork's original call, which was 'log' -- overridden here after reading the full existing row): this exact event (EU CHMP positive opinion, EMEA/H/C/003820, VR-0000336194, adopted 2026-12-10, same dMMR endometrial indication) is already fully described in deals_db.py row 'alteogen_msd_keytruda-qlex-fda-sbla-endometrial_2026-12-03' (added 2026-12-25), including its date, the EMA document identifiers, and the exact same unresolved ambiguity over whether it covers the SC presentation -- that row's own CAVEAT text states this was deliberately 'left unlogged rather than guessed at -- flagged here for a future run to revisit once the European Commission decision and updated SmPC are published.' No EC decision or updated SmPC was found to have been published since 2026-12-25 (checked this run). Logging this as a second, separate row would duplicate the same event and the same open question under two different deal_ids rather than resolving anything -- a dedupe failure at the event level (SKILL.md 1.1 rule 3: 'same underlying event already logged ... same parties, same event type, same date' -- here the identical CHMP action is already narrated, with URL, inside an existing row). No change made to the existing row since nothing new was confirmed.",
+      "event_key": "keytruda_chmp-dec2026_dmmr-endometrial-extension",
+      "canonical": true,
+      "corroborating_urls": [
+        "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026",
+        "https://www.ema.europa.eu/en/medicines/human/variation/keytruda-3",
+        "https://oncodaily.com/voices/giuseppe-caruso-656971"
+      ]
+    }
+  ],
+  "findings": [],
+  "blocked_domains_hit": [],
+  "dart_fallback_used": [],
+  "notes": "Research fork (Step 1) initially returned one candidate as verdict=log (the 2026-12-10 EU CHMP Keytruda dMMR-endometrial opinion), reasoning it was genuinely new since it isn't itself a deals_db.py row. On Sentinel review at merge time (Step 2/3), the existing row 'alteogen_msd_keytruda-qlex-fda-sbla-endometrial_2026-12-03' (added 2026-12-25) was found to already narrate this identical CHMP action -- including its EMA document IDs and the same open question about SC-presentation applicability -- as a deliberate CAVEAT, explicitly deferred pending the EC decision/updated SmPC. No new confirming primary document was found this run, so the candidate was reclassified reject/dup_event at merge time rather than logged as a second row duplicating the same open question. Net result: zero new findings today, consistent with 2026-12-28 and 2026-12-29. Tracked technologies with no in-window coverage: all except the ALT-B4/Keytruda family, i.e. XeriJect, Microglassification, Prestige IDC224, InventageLab, Samsung Bioepis PH20, Alphamab, BRL/Ipca, Arecor Arestat, GC Biopharma, Chong Kun Dang, Bambusa, Lonza, BD/Ypsomed, HyDiffuse, Amicogen, Henlius entries, etc. No Gate D conflicts against existing rows were found. No domains were egress-blocked this run (the flagged Korean outlets were not needed, since Tier 4 Korean-disclosure queries produced no new candidates)."
+}
